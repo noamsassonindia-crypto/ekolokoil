@@ -1,0 +1,35 @@
+nohup: ignoring input
+[32m[2025-10-03 10:03:50.718] [INFO] [MAIN][0m Starting SmartFoxServer Pro 1.6.6 Node.js implementation
+[32m[2025-10-03 10:03:50.720] [INFO] [SERVER][0m Initializing SmartFoxServer Pro 1.6.6
+[34m[2025-10-03 10:03:50.720] [DEBUG] [SERVER][0m Core data structures initialized
+[32m[2025-10-03 10:03:50.721] [INFO] [DB][0m Initializing database connection
+[34m[2025-10-03 10:03:50.721] [DEBUG] [DB][0m Creating PostgreSQL client
+[34m[2025-10-03 10:03:50.723] [DEBUG] [DB][0m Connecting to database...
+[32m[2025-10-03 10:03:50.731] [INFO] [SERVER][0m Initializing default rooms
+[32m[2025-10-03 10:03:50.732] [INFO] [SERVER][0m No rooms found in database; creating built-in default rooms
+[34m[2025-10-03 10:03:50.732] [DEBUG] [SERVER][0m Creating 8 default rooms
+[32m[2025-10-03 10:03:50.732] [INFO] [SERVER][0m Successfully created 8 default rooms
+[32m[2025-10-03 10:03:50.732] [INFO] [SERVER][0m Starting socket server
+[32m[2025-10-03 10:03:50.750] [INFO] [SERVER][0m Starting performance monitoring
+[32m[2025-10-03 10:03:50.750] [INFO] [SERVER][0m SmartFoxServer Pro 1.6.6 Node.js implementation started successfully
+[32m[2025-10-03 10:03:50.750] [INFO] [SERVER][0m Socket server listening on port 9339
+[32m[2025-10-03 10:03:50.750] [INFO] [SERVER][0m HTTP server listening on port 8080
+[32m[2025-10-03 10:03:50.751] [INFO] [SERVER][0m Debug mode enabled - Level: DEBUG
+[32m[2025-10-03 10:03:50.751] [INFO] [MAIN][0m 🚀 SmartFoxServer Pro 1.6.6 Node.js implementation is running!
+[32m[2025-10-03 10:03:50.751] [INFO] [MAIN][0m 📡 Socket server ready for Flash clients
+[32m[2025-10-03 10:03:50.751] [INFO] [MAIN][0m 🌐 HTTP server ready for polling connections
+[32m[2025-10-03 10:03:50.751] [INFO] [MAIN][0m 🔧 Debug logging enabled with comprehensive monitoring
+[32m[2025-10-03 10:03:50.751] [INFO] [MAIN][0m ⏹️  Use Ctrl+C to stop the server
+[32m[10:03:50.752] [INFO] [DEBUG] Extension debugging system initialized[0m
+[10:03:50.755] [INFO] [DEBUG] Debug level: 2 (0=errors, 1=basic, 2=detailed, 3=verbose)[0m
+[10:03:50.755] [INFO] [DEBUG] Performance reporting will occur every 5 minutes[0m
+[32m[2025-10-03 10:03:50.756] [INFO] [SERVER][0m Socket server listening on port 9339
+[32m[2025-10-03 10:03:50.774] [INFO] [DB][0m Successfully connected to PostgreSQL database
+[34m[2025-10-03 10:03:50.779] [DEBUG] [DB][0m Database connection test successful
+[32m[2025-10-03 10:03:50.779] [INFO] [DB][0m Loading rooms from database
+[34m[2025-10-03 10:03:50.784] [DEBUG] [DB][0m Found 51 rooms in database
+[32m[2025-10-03 10:03:50.785] [INFO] [DB][0m Successfully loaded 51 rooms from database
+[32m[2025-10-03 10:05:52.711] [INFO] [MAIN][0m SIGTERM received, shutting down gracefully
+[32m[2025-10-03 10:05:52.712] [INFO] [SHUTDOWN][0m Final server statistics
+[32m[2025-10-03 10:05:52.712] [INFO] [DB][0m Closing database connection
+[32m[2025-10-03 10:05:52.713] [INFO] [MAIN][0m Server shutdown complete

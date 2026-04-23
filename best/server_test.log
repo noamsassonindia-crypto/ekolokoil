@@ -1,0 +1,1335 @@
+[32m[2026-04-22 21:12:23.608] [INFO] [MAIN][0m Starting SmartFoxServer Pro 1.6.6 Node.js implementation
+[32m[2026-04-22 21:12:23.611] [INFO] [SERVER][0m Initializing SmartFoxServer Pro 1.6.6
+[34m[2026-04-22 21:12:23.612] [DEBUG] [SERVER][0m Core data structures initialized
+[32m[2026-04-22 21:12:23.613] [INFO] [DB][0m Initializing database connection
+[34m[2026-04-22 21:12:23.613] [DEBUG] [DB][0m Creating PostgreSQL client
+[34m[2026-04-22 21:12:23.615] [DEBUG] [DB][0m Connecting to database...
+[32m[2026-04-22 21:12:23.619] [INFO] [SERVER][0m Initializing default rooms
+[32m[2026-04-22 21:12:23.620] [INFO] [SERVER][0m No rooms found in database; creating built-in default rooms
+[34m[2026-04-22 21:12:23.621] [DEBUG] [SERVER][0m Creating 8 default rooms
+[32m[2026-04-22 21:12:23.621] [INFO] [SERVER][0m Successfully created 8 default rooms
+[32m[2026-04-22 21:12:23.621] [INFO] [SERVER][0m Starting socket server
+[32m[2026-04-22 21:12:23.623] [INFO] [SERVER][0m Starting performance monitoring
+[32m[2026-04-22 21:12:23.624] [INFO] [SERVER][0m SmartFoxServer Pro 1.6.6 Node.js implementation started successfully
+[32m[2026-04-22 21:12:23.624] [INFO] [SERVER][0m Socket server listening on port 9339
+[32m[2026-04-22 21:12:23.624] [INFO] [SERVER][0m HTTP server listening on port 8766
+[32m[2026-04-22 21:12:23.624] [INFO] [SERVER][0m Debug mode enabled - Level: DEBUG
+[32m[2026-04-22 21:12:23.624] [INFO] [MAIN][0m 🚀 SmartFoxServer Pro 1.6.6 Node.js implementation is running!
+[32m[2026-04-22 21:12:23.624] [INFO] [MAIN][0m 📡 Socket server ready for Flash clients
+[32m[2026-04-22 21:12:23.624] [INFO] [MAIN][0m 🌐 HTTP server ready for polling connections
+[32m[2026-04-22 21:12:23.625] [INFO] [MAIN][0m 🔧 Debug logging enabled with comprehensive monitoring
+[32m[2026-04-22 21:12:23.625] [INFO] [MAIN][0m ⏹️  Use Ctrl+C to stop the server
+[32m[21:12:23.625] [INFO] [DEBUG] Extension debugging system initialized[0m
+[21:12:23.625] [INFO] [DEBUG] Debug level: 2 (0=errors, 1=basic, 2=detailed, 3=verbose)[0m
+[21:12:23.625] [INFO] [DEBUG] Performance reporting will occur every 5 minutes[0m
+[32m[2026-04-22 21:12:23.626] [INFO] [SERVER][0m Socket server listening on port 9339
+[31m[1m[2026-04-22 21:12:23.627] [ERROR] [DB][0m Database connection failed
+[33m[2026-04-22 21:12:23.628] [WARN] [DB][0m Server will continue without database functionality
+[34m[2026-04-22 21:12:26.558] [DEBUG] [STATE_TRACKER][0m Connection state transition
+[36m[2026-04-22 21:12:26.562] [SOCKET] [NETWORK][0m New socket connection established
+[32m[2026-04-22 21:12:26.563] [INFO] [SECURITY][0m Sending Flash crossdomain policy
+[32m[2026-04-22 21:12:26.563] [INFO] [SECURITY][0m Sending Flash crossdomain policy
+[32m[2026-04-22 21:12:26.565] [INFO] [XML_INCOMING][0m INCOMING sys/verChk r=0 len=69 user=NOT_LOGGED_IN cid=::ffff:127.0.0.1:63234_1776892346558
+[34m[2026-04-22 21:12:26.565] [DEBUG] [SYS_MSG][0m 🔵 System message: verChk
+[34m[2026-04-22 21:12:26.565] [DEBUG] [VERSION][0m Starting version check process
+[34m[2026-04-22 21:12:26.566] [DEBUG] [VERSION][0m Version regex matching result
+[34m[2026-04-22 21:12:26.566] [DEBUG] [VERSION][0m Client version extracted successfully
+[32m[2026-04-22 21:12:26.566] [INFO] [VERSION][0m Client version validation successful - sending API OK
+[32m[2026-04-22 21:12:26.566] [INFO] [XML_OUTGOING][0m OUTGOING sys/apiOK r=0 len=53 user=NOT_LOGGED_IN cid=::ffff:127.0.0.1:63234_1776892346558
+[32m[2026-04-22 21:12:26.566] [INFO] [VERSION][0m Version check completed successfully
+[34m[2026-04-22 21:12:26.567] [DEBUG] [MESSAGE][0m Message handling completed
+[32m[2026-04-22 21:12:26.567] [INFO] [XML_INCOMING][0m INCOMING sys/rndK r=0 len=52 user=NOT_LOGGED_IN cid=::ffff:127.0.0.1:63234_1776892346558
+[34m[2026-04-22 21:12:26.567] [DEBUG] [SYS_MSG][0m 🔵 System message: rndK
+[34m[2026-04-22 21:12:26.567] [DEBUG] [AUTH][0m Generated random key for client
+[32m[2026-04-22 21:12:26.568] [INFO] [XML_SYSTEM_RANDOM_KEY][0m SYSTEM_RANDOM_KEY UNKNOWN/UNKNOWN len=22 user=NOT_LOGGED_IN cid=::ffff:127.0.0.1:63234_1776892346558
+[32m[2026-04-22 21:12:26.568] [INFO] [XML_OUTGOING][0m OUTGOING sys/rndK r=0 len=65 user=NOT_LOGGED_IN cid=::ffff:127.0.0.1:63234_1776892346558
+[34m[2026-04-22 21:12:26.568] [DEBUG] [AUTH][0m Random key sent - client can now login
+[34m[2026-04-22 21:12:26.568] [DEBUG] [MESSAGE][0m Message handling completed
+[32m[2026-04-22 21:12:26.571] [INFO] [XML_INCOMING][0m INCOMING sys/login r=0 len=172 user=NOT_LOGGED_IN cid=::ffff:127.0.0.1:63234_1776892346558
+[34m[2026-04-22 21:12:26.571] [DEBUG] [SYS_MSG][0m 🔵 System message: login
+[32m[2026-04-22 21:12:26.572] [INFO] [AUTH][0m Login attempt started
+[32m[2026-04-22 21:12:26.572] [INFO] [AUTH][0m Login attempt: testuser from ::ffff:127.0.0.1
+[32m[2026-04-22 21:12:26.572] [INFO] [AUTH][0m Authenticating user
+[35m[2026-04-22 21:12:26.572] [DB] [DATABASE][0m Executing authentication query
+[34m[2026-04-22 21:12:26.573] [DEBUG] [MESSAGE][0m Message handling completed
+[31m[1m[2026-04-22 21:12:41.578] [ERROR] [ERROR_PATTERN][0m Error pattern recorded
+[34m[2026-04-22 21:12:41.582] [DEBUG] [STATE_TRACKER][0m Connection state transition
+[31m[1m[2026-04-22 21:12:41.582] [ERROR] [SOCKET][0m Socket error occurred
+[32m[2026-04-22 21:12:41.582] [INFO] [USER][0m Socket disconnected before login
+[34m[2026-04-22 21:12:41.582] [DEBUG] [STATE_TRACKER][0m Connection state transition
+[36m[2026-04-22 21:12:41.582] [SOCKET] [NETWORK][0m Socket connection closed
+[32m[2026-04-22 21:12:41.582] [INFO] [USER][0m Socket disconnected before login
+[21:17:23.609] [INFO] [PERF] 
+================================================================================[0m
+[21:17:23.613] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:17:23.613] [INFO] [PERF] ================================================================================[0m
+[21:17:23.613] [INFO] [PERF] Uptime: 5m 0s[0m
+[21:17:23.614] [INFO] [PERF] Extension Calls: 0[0m
+[21:17:23.614] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:17:23.614] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:17:23.614] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:17:23.614] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:17:23.614] [INFO] [PERF] [0m
+[21:17:23.614] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:17:23.614] [INFO] [PERF] ================================================================================[0m
+[21:22:23.616] [INFO] [PERF] 
+================================================================================[0m
+[21:22:23.617] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:22:23.617] [INFO] [PERF] ================================================================================[0m
+[21:22:23.617] [INFO] [PERF] Uptime: 10m 0s[0m
+[21:22:23.617] [INFO] [PERF] Extension Calls: 0[0m
+[21:22:23.617] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:22:23.618] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:22:23.618] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:22:23.618] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:22:23.618] [INFO] [PERF] [0m
+[21:22:23.618] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:22:23.618] [INFO] [PERF] ================================================================================[0m
+[21:27:23.623] [INFO] [PERF] 
+================================================================================[0m
+[21:27:23.627] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:27:23.627] [INFO] [PERF] ================================================================================[0m
+[21:27:23.627] [INFO] [PERF] Uptime: 15m 0s[0m
+[21:27:23.627] [INFO] [PERF] Extension Calls: 0[0m
+[21:27:23.628] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:27:23.628] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:27:23.628] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:27:23.628] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:27:23.628] [INFO] [PERF] [0m
+[21:27:23.628] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:27:23.628] [INFO] [PERF] ================================================================================[0m
+[21:32:23.628] [INFO] [PERF] 
+================================================================================[0m
+[21:32:23.632] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:32:23.633] [INFO] [PERF] ================================================================================[0m
+[21:32:23.633] [INFO] [PERF] Uptime: 20m 0s[0m
+[21:32:23.633] [INFO] [PERF] Extension Calls: 0[0m
+[21:32:23.633] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:32:23.633] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:32:23.633] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:32:23.633] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:32:23.633] [INFO] [PERF] [0m
+[21:32:23.634] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:32:23.634] [INFO] [PERF] ================================================================================[0m
+[21:37:23.641] [INFO] [PERF] 
+================================================================================[0m
+[21:37:23.645] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:37:23.645] [INFO] [PERF] ================================================================================[0m
+[21:37:23.645] [INFO] [PERF] Uptime: 25m 0s[0m
+[21:37:23.645] [INFO] [PERF] Extension Calls: 0[0m
+[21:37:23.645] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:37:23.645] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:37:23.645] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:37:23.645] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:37:23.645] [INFO] [PERF] [0m
+[21:37:23.645] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:37:23.646] [INFO] [PERF] ================================================================================[0m
+[21:42:23.642] [INFO] [PERF] 
+================================================================================[0m
+[21:42:23.646] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:42:23.646] [INFO] [PERF] ================================================================================[0m
+[21:42:23.646] [INFO] [PERF] Uptime: 30m 0s[0m
+[21:42:23.647] [INFO] [PERF] Extension Calls: 0[0m
+[21:42:23.647] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:42:23.647] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:42:23.647] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:42:23.647] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:42:23.647] [INFO] [PERF] [0m
+[21:42:23.647] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:42:23.647] [INFO] [PERF] ================================================================================[0m
+[21:47:23.656] [INFO] [PERF] 
+================================================================================[0m
+[21:47:23.659] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:47:23.660] [INFO] [PERF] ================================================================================[0m
+[21:47:23.660] [INFO] [PERF] Uptime: 35m 0s[0m
+[21:47:23.660] [INFO] [PERF] Extension Calls: 0[0m
+[21:47:23.661] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:47:23.661] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:47:23.661] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:47:23.661] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:47:23.662] [INFO] [PERF] [0m
+[21:47:23.662] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:47:23.662] [INFO] [PERF] ================================================================================[0m
+[21:52:23.662] [INFO] [PERF] 
+================================================================================[0m
+[21:52:23.665] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:52:23.666] [INFO] [PERF] ================================================================================[0m
+[21:52:23.666] [INFO] [PERF] Uptime: 40m 0s[0m
+[21:52:23.666] [INFO] [PERF] Extension Calls: 0[0m
+[21:52:23.666] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:52:23.666] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:52:23.666] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:52:23.666] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:52:23.666] [INFO] [PERF] [0m
+[21:52:23.666] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:52:23.666] [INFO] [PERF] ================================================================================[0m
+[21:57:23.673] [INFO] [PERF] 
+================================================================================[0m
+[21:57:23.677] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[21:57:23.677] [INFO] [PERF] ================================================================================[0m
+[21:57:23.677] [INFO] [PERF] Uptime: 45m 0s[0m
+[21:57:23.677] [INFO] [PERF] Extension Calls: 0[0m
+[21:57:23.677] [INFO] [PERF] Calls per Second: 0.00[0m
+[21:57:23.678] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[21:57:23.678] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[21:57:23.678] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[21:57:23.678] [INFO] [PERF] [0m
+[21:57:23.678] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[21:57:23.678] [INFO] [PERF] ================================================================================[0m
+[22:02:23.681] [INFO] [PERF] 
+================================================================================[0m
+[22:02:23.766] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:02:23.766] [INFO] [PERF] ================================================================================[0m
+[22:02:23.766] [INFO] [PERF] Uptime: 50m 0s[0m
+[22:02:23.766] [INFO] [PERF] Extension Calls: 0[0m
+[22:02:23.766] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:02:23.766] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:02:23.766] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:02:23.766] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:02:23.766] [INFO] [PERF] [0m
+[22:02:23.767] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:02:23.767] [INFO] [PERF] ================================================================================[0m
+[22:07:23.684] [INFO] [PERF] 
+================================================================================[0m
+[22:07:23.688] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:07:23.688] [INFO] [PERF] ================================================================================[0m
+[22:07:23.688] [INFO] [PERF] Uptime: 55m 0s[0m
+[22:07:23.688] [INFO] [PERF] Extension Calls: 0[0m
+[22:07:23.688] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:07:23.688] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:07:23.688] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:07:23.689] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:07:23.689] [INFO] [PERF] [0m
+[22:07:23.689] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:07:23.689] [INFO] [PERF] ================================================================================[0m
+[22:12:23.698] [INFO] [PERF] 
+================================================================================[0m
+[22:12:23.699] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:12:23.699] [INFO] [PERF] ================================================================================[0m
+[22:12:23.699] [INFO] [PERF] Uptime: 1h 0m 0s[0m
+[22:12:23.699] [INFO] [PERF] Extension Calls: 0[0m
+[22:12:23.699] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:12:23.700] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:12:23.700] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:12:23.700] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:12:23.700] [INFO] [PERF] [0m
+[22:12:23.700] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:12:23.700] [INFO] [PERF] ================================================================================[0m
+[22:17:23.702] [INFO] [PERF] 
+================================================================================[0m
+[22:17:23.706] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:17:23.706] [INFO] [PERF] ================================================================================[0m
+[22:17:23.707] [INFO] [PERF] Uptime: 1h 5m 0s[0m
+[22:17:23.707] [INFO] [PERF] Extension Calls: 0[0m
+[22:17:23.707] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:17:23.707] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:17:23.707] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:17:23.707] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:17:23.707] [INFO] [PERF] [0m
+[22:17:23.707] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:17:23.708] [INFO] [PERF] ================================================================================[0m
+[22:22:23.707] [INFO] [PERF] 
+================================================================================[0m
+[22:22:23.708] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:22:23.708] [INFO] [PERF] ================================================================================[0m
+[22:22:23.708] [INFO] [PERF] Uptime: 1h 10m 0s[0m
+[22:22:23.709] [INFO] [PERF] Extension Calls: 0[0m
+[22:22:23.709] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:22:23.709] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:22:23.709] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:22:23.709] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:22:23.709] [INFO] [PERF] [0m
+[22:22:23.709] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:22:23.709] [INFO] [PERF] ================================================================================[0m
+[22:27:23.719] [INFO] [PERF] 
+================================================================================[0m
+[22:27:23.720] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:27:23.720] [INFO] [PERF] ================================================================================[0m
+[22:27:23.720] [INFO] [PERF] Uptime: 1h 15m 0s[0m
+[22:27:23.720] [INFO] [PERF] Extension Calls: 0[0m
+[22:27:23.721] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:27:23.721] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:27:23.721] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:27:23.721] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:27:23.721] [INFO] [PERF] [0m
+[22:27:23.722] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:27:23.722] [INFO] [PERF] ================================================================================[0m
+[22:32:23.733] [INFO] [PERF] 
+================================================================================[0m
+[22:32:23.737] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:32:23.737] [INFO] [PERF] ================================================================================[0m
+[22:32:23.737] [INFO] [PERF] Uptime: 1h 20m 0s[0m
+[22:32:23.737] [INFO] [PERF] Extension Calls: 0[0m
+[22:32:23.737] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:32:23.737] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:32:23.737] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:32:23.737] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:32:23.738] [INFO] [PERF] [0m
+[22:32:23.738] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:32:23.738] [INFO] [PERF] ================================================================================[0m
+[22:37:23.736] [INFO] [PERF] 
+================================================================================[0m
+[22:37:23.737] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:37:23.737] [INFO] [PERF] ================================================================================[0m
+[22:37:23.737] [INFO] [PERF] Uptime: 1h 25m 0s[0m
+[22:37:23.737] [INFO] [PERF] Extension Calls: 0[0m
+[22:37:23.737] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:37:23.737] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:37:23.737] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:37:23.737] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:37:23.737] [INFO] [PERF] [0m
+[22:37:23.738] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:37:23.738] [INFO] [PERF] ================================================================================[0m
+[22:42:23.743] [INFO] [PERF] 
+================================================================================[0m
+[22:42:23.748] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:42:23.748] [INFO] [PERF] ================================================================================[0m
+[22:42:23.748] [INFO] [PERF] Uptime: 1h 30m 0s[0m
+[22:42:23.748] [INFO] [PERF] Extension Calls: 0[0m
+[22:42:23.748] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:42:23.748] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:42:23.749] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:42:23.749] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:42:23.749] [INFO] [PERF] [0m
+[22:42:23.749] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:42:23.750] [INFO] [PERF] ================================================================================[0m
+[22:47:23.752] [INFO] [PERF] 
+================================================================================[0m
+[22:47:23.756] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:47:23.756] [INFO] [PERF] ================================================================================[0m
+[22:47:23.756] [INFO] [PERF] Uptime: 1h 35m 0s[0m
+[22:47:23.756] [INFO] [PERF] Extension Calls: 0[0m
+[22:47:23.757] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:47:23.757] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:47:23.757] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:47:23.757] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:47:23.757] [INFO] [PERF] [0m
+[22:47:23.757] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:47:23.757] [INFO] [PERF] ================================================================================[0m
+[22:52:23.755] [INFO] [PERF] 
+================================================================================[0m
+[22:52:23.758] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:52:23.759] [INFO] [PERF] ================================================================================[0m
+[22:52:23.759] [INFO] [PERF] Uptime: 1h 40m 0s[0m
+[22:52:23.759] [INFO] [PERF] Extension Calls: 0[0m
+[22:52:23.759] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:52:23.759] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:52:23.759] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:52:23.760] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:52:23.760] [INFO] [PERF] [0m
+[22:52:23.760] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:52:23.760] [INFO] [PERF] ================================================================================[0m
+[22:57:23.755] [INFO] [PERF] 
+================================================================================[0m
+[22:57:23.758] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[22:57:23.759] [INFO] [PERF] ================================================================================[0m
+[22:57:23.759] [INFO] [PERF] Uptime: 1h 45m 0s[0m
+[22:57:23.759] [INFO] [PERF] Extension Calls: 0[0m
+[22:57:23.759] [INFO] [PERF] Calls per Second: 0.00[0m
+[22:57:23.759] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[22:57:23.759] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[22:57:23.759] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[22:57:23.759] [INFO] [PERF] [0m
+[22:57:23.760] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[22:57:23.760] [INFO] [PERF] ================================================================================[0m
+[23:02:23.764] [INFO] [PERF] 
+================================================================================[0m
+[23:02:23.768] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:02:23.768] [INFO] [PERF] ================================================================================[0m
+[23:02:23.768] [INFO] [PERF] Uptime: 1h 50m 0s[0m
+[23:02:23.769] [INFO] [PERF] Extension Calls: 0[0m
+[23:02:23.769] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:02:23.769] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:02:23.769] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:02:23.769] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:02:23.770] [INFO] [PERF] [0m
+[23:02:23.770] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:02:23.770] [INFO] [PERF] ================================================================================[0m
+[23:07:23.773] [INFO] [PERF] 
+================================================================================[0m
+[23:07:23.777] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:07:23.777] [INFO] [PERF] ================================================================================[0m
+[23:07:23.778] [INFO] [PERF] Uptime: 1h 55m 0s[0m
+[23:07:23.778] [INFO] [PERF] Extension Calls: 0[0m
+[23:07:23.778] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:07:23.778] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:07:23.778] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:07:23.778] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:07:23.778] [INFO] [PERF] [0m
+[23:07:23.778] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:07:23.778] [INFO] [PERF] ================================================================================[0m
+[23:12:23.786] [INFO] [PERF] 
+================================================================================[0m
+[23:12:23.790] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:12:23.790] [INFO] [PERF] ================================================================================[0m
+[23:12:23.790] [INFO] [PERF] Uptime: 2h 0m 0s[0m
+[23:12:23.790] [INFO] [PERF] Extension Calls: 0[0m
+[23:12:23.791] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:12:23.791] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:12:23.791] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:12:23.791] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:12:23.791] [INFO] [PERF] [0m
+[23:12:23.791] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:12:23.791] [INFO] [PERF] ================================================================================[0m
+[23:17:23.796] [INFO] [PERF] 
+================================================================================[0m
+[23:17:23.797] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:17:23.797] [INFO] [PERF] ================================================================================[0m
+[23:17:23.797] [INFO] [PERF] Uptime: 2h 5m 0s[0m
+[23:17:23.797] [INFO] [PERF] Extension Calls: 0[0m
+[23:17:23.797] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:17:23.797] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:17:23.797] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:17:23.797] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:17:23.797] [INFO] [PERF] [0m
+[23:17:23.797] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:17:23.797] [INFO] [PERF] ================================================================================[0m
+[23:22:23.811] [INFO] [PERF] 
+================================================================================[0m
+[23:22:23.815] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:22:23.815] [INFO] [PERF] ================================================================================[0m
+[23:22:23.816] [INFO] [PERF] Uptime: 2h 10m 0s[0m
+[23:22:23.816] [INFO] [PERF] Extension Calls: 0[0m
+[23:22:23.816] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:22:23.816] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:22:23.816] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:22:23.816] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:22:23.816] [INFO] [PERF] [0m
+[23:22:23.817] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:22:23.817] [INFO] [PERF] ================================================================================[0m
+[23:27:23.814] [INFO] [PERF] 
+================================================================================[0m
+[23:27:23.818] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:27:23.818] [INFO] [PERF] ================================================================================[0m
+[23:27:23.818] [INFO] [PERF] Uptime: 2h 15m 0s[0m
+[23:27:23.818] [INFO] [PERF] Extension Calls: 0[0m
+[23:27:23.818] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:27:23.818] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:27:23.818] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:27:23.819] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:27:23.819] [INFO] [PERF] [0m
+[23:27:23.819] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:27:23.819] [INFO] [PERF] ================================================================================[0m
+[23:32:23.822] [INFO] [PERF] 
+================================================================================[0m
+[23:32:23.825] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:32:23.826] [INFO] [PERF] ================================================================================[0m
+[23:32:23.826] [INFO] [PERF] Uptime: 2h 20m 0s[0m
+[23:32:23.826] [INFO] [PERF] Extension Calls: 0[0m
+[23:32:23.827] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:32:23.827] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:32:23.827] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:32:23.827] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:32:23.827] [INFO] [PERF] [0m
+[23:32:23.827] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:32:23.828] [INFO] [PERF] ================================================================================[0m
+[23:37:23.831] [INFO] [PERF] 
+================================================================================[0m
+[23:37:23.833] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:37:23.833] [INFO] [PERF] ================================================================================[0m
+[23:37:23.833] [INFO] [PERF] Uptime: 2h 25m 0s[0m
+[23:37:23.833] [INFO] [PERF] Extension Calls: 0[0m
+[23:37:23.833] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:37:23.833] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:37:23.833] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:37:23.834] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:37:23.834] [INFO] [PERF] [0m
+[23:37:23.834] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:37:23.834] [INFO] [PERF] ================================================================================[0m
+[23:42:23.836] [INFO] [PERF] 
+================================================================================[0m
+[23:42:23.837] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:42:23.837] [INFO] [PERF] ================================================================================[0m
+[23:42:23.837] [INFO] [PERF] Uptime: 2h 30m 0s[0m
+[23:42:23.837] [INFO] [PERF] Extension Calls: 0[0m
+[23:42:23.837] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:42:23.837] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:42:23.837] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:42:23.837] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:42:23.838] [INFO] [PERF] [0m
+[23:42:23.838] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:42:23.838] [INFO] [PERF] ================================================================================[0m
+[23:47:23.837] [INFO] [PERF] 
+================================================================================[0m
+[23:47:23.841] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:47:23.842] [INFO] [PERF] ================================================================================[0m
+[23:47:23.842] [INFO] [PERF] Uptime: 2h 35m 0s[0m
+[23:47:23.842] [INFO] [PERF] Extension Calls: 0[0m
+[23:47:23.842] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:47:23.843] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:47:23.843] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:47:23.843] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:47:23.843] [INFO] [PERF] [0m
+[23:47:23.844] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:47:23.844] [INFO] [PERF] ================================================================================[0m
+[23:52:23.844] [INFO] [PERF] 
+================================================================================[0m
+[23:52:23.848] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:52:23.849] [INFO] [PERF] ================================================================================[0m
+[23:52:23.849] [INFO] [PERF] Uptime: 2h 40m 0s[0m
+[23:52:23.849] [INFO] [PERF] Extension Calls: 0[0m
+[23:52:23.849] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:52:23.849] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:52:23.849] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:52:23.849] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:52:23.849] [INFO] [PERF] [0m
+[23:52:23.849] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:52:23.849] [INFO] [PERF] ================================================================================[0m
+[23:57:23.858] [INFO] [PERF] 
+================================================================================[0m
+[23:57:23.862] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[23:57:23.862] [INFO] [PERF] ================================================================================[0m
+[23:57:23.862] [INFO] [PERF] Uptime: 2h 45m 0s[0m
+[23:57:23.862] [INFO] [PERF] Extension Calls: 0[0m
+[23:57:23.863] [INFO] [PERF] Calls per Second: 0.00[0m
+[23:57:23.863] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[23:57:23.863] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[23:57:23.864] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[23:57:23.864] [INFO] [PERF] [0m
+[23:57:23.864] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[23:57:23.864] [INFO] [PERF] ================================================================================[0m
+[00:02:23.867] [INFO] [PERF] 
+================================================================================[0m
+[00:02:23.871] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:02:23.872] [INFO] [PERF] ================================================================================[0m
+[00:02:23.872] [INFO] [PERF] Uptime: 2h 50m 0s[0m
+[00:02:23.872] [INFO] [PERF] Extension Calls: 0[0m
+[00:02:23.872] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:02:23.872] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:02:23.872] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:02:23.872] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:02:23.873] [INFO] [PERF] [0m
+[00:02:23.873] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:02:23.873] [INFO] [PERF] ================================================================================[0m
+[00:07:23.871] [INFO] [PERF] 
+================================================================================[0m
+[00:07:23.875] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:07:23.876] [INFO] [PERF] ================================================================================[0m
+[00:07:23.876] [INFO] [PERF] Uptime: 2h 55m 0s[0m
+[00:07:23.876] [INFO] [PERF] Extension Calls: 0[0m
+[00:07:23.876] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:07:23.876] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:07:23.876] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:07:23.876] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:07:23.876] [INFO] [PERF] [0m
+[00:07:23.877] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:07:23.877] [INFO] [PERF] ================================================================================[0m
+[00:12:23.872] [INFO] [PERF] 
+================================================================================[0m
+[00:12:23.874] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:12:23.874] [INFO] [PERF] ================================================================================[0m
+[00:12:23.874] [INFO] [PERF] Uptime: 3h 0m 0s[0m
+[00:12:23.874] [INFO] [PERF] Extension Calls: 0[0m
+[00:12:23.875] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:12:23.875] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:12:23.875] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:12:23.875] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:12:23.875] [INFO] [PERF] [0m
+[00:12:23.875] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:12:23.875] [INFO] [PERF] ================================================================================[0m
+[00:17:23.882] [INFO] [PERF] 
+================================================================================[0m
+[00:17:23.886] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:17:23.886] [INFO] [PERF] ================================================================================[0m
+[00:17:23.886] [INFO] [PERF] Uptime: 3h 5m 0s[0m
+[00:17:23.887] [INFO] [PERF] Extension Calls: 0[0m
+[00:17:23.887] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:17:23.887] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:17:23.887] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:17:23.887] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:17:23.887] [INFO] [PERF] [0m
+[00:17:23.887] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:17:23.887] [INFO] [PERF] ================================================================================[0m
+[00:22:23.884] [INFO] [PERF] 
+================================================================================[0m
+[00:22:23.884] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:22:23.884] [INFO] [PERF] ================================================================================[0m
+[00:22:23.885] [INFO] [PERF] Uptime: 3h 10m 0s[0m
+[00:22:23.885] [INFO] [PERF] Extension Calls: 0[0m
+[00:22:23.885] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:22:23.885] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:22:23.885] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:22:23.886] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:22:23.886] [INFO] [PERF] [0m
+[00:22:23.886] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:22:23.886] [INFO] [PERF] ================================================================================[0m
+[00:27:23.898] [INFO] [PERF] 
+================================================================================[0m
+[00:27:23.902] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:27:23.903] [INFO] [PERF] ================================================================================[0m
+[00:27:23.903] [INFO] [PERF] Uptime: 3h 15m 0s[0m
+[00:27:23.903] [INFO] [PERF] Extension Calls: 0[0m
+[00:27:23.903] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:27:23.903] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:27:23.904] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:27:23.904] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:27:23.904] [INFO] [PERF] [0m
+[00:27:23.904] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:27:23.904] [INFO] [PERF] ================================================================================[0m
+[00:32:23.909] [INFO] [PERF] 
+================================================================================[0m
+[00:32:23.913] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:32:23.913] [INFO] [PERF] ================================================================================[0m
+[00:32:23.913] [INFO] [PERF] Uptime: 3h 20m 0s[0m
+[00:32:23.913] [INFO] [PERF] Extension Calls: 0[0m
+[00:32:23.913] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:32:23.914] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:32:23.914] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:32:23.914] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:32:23.914] [INFO] [PERF] [0m
+[00:32:23.914] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:32:23.914] [INFO] [PERF] ================================================================================[0m
+[00:37:23.923] [INFO] [PERF] 
+================================================================================[0m
+[00:37:23.927] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:37:23.927] [INFO] [PERF] ================================================================================[0m
+[00:37:23.927] [INFO] [PERF] Uptime: 3h 25m 0s[0m
+[00:37:23.927] [INFO] [PERF] Extension Calls: 0[0m
+[00:37:23.928] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:37:23.928] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:37:23.928] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:37:23.928] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:37:23.928] [INFO] [PERF] [0m
+[00:37:23.928] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:37:23.928] [INFO] [PERF] ================================================================================[0m
+[00:42:23.935] [INFO] [PERF] 
+================================================================================[0m
+[00:42:23.939] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:42:23.939] [INFO] [PERF] ================================================================================[0m
+[00:42:23.939] [INFO] [PERF] Uptime: 3h 30m 0s[0m
+[00:42:23.940] [INFO] [PERF] Extension Calls: 0[0m
+[00:42:23.940] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:42:23.940] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:42:23.940] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:42:23.940] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:42:23.940] [INFO] [PERF] [0m
+[00:42:23.940] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:42:23.940] [INFO] [PERF] ================================================================================[0m
+[00:47:23.940] [INFO] [PERF] 
+================================================================================[0m
+[00:47:23.944] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:47:23.944] [INFO] [PERF] ================================================================================[0m
+[00:47:23.944] [INFO] [PERF] Uptime: 3h 35m 0s[0m
+[00:47:23.944] [INFO] [PERF] Extension Calls: 0[0m
+[00:47:23.945] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:47:23.945] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:47:23.945] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:47:23.945] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:47:23.945] [INFO] [PERF] [0m
+[00:47:23.945] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:47:23.945] [INFO] [PERF] ================================================================================[0m
+[00:52:23.948] [INFO] [PERF] 
+================================================================================[0m
+[00:52:23.952] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:52:23.952] [INFO] [PERF] ================================================================================[0m
+[00:52:23.953] [INFO] [PERF] Uptime: 3h 40m 0s[0m
+[00:52:23.953] [INFO] [PERF] Extension Calls: 0[0m
+[00:52:23.953] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:52:23.953] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:52:23.953] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:52:23.954] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:52:23.954] [INFO] [PERF] [0m
+[00:52:23.954] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:52:23.954] [INFO] [PERF] ================================================================================[0m
+[00:57:23.949] [INFO] [PERF] 
+================================================================================[0m
+[00:57:23.953] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[00:57:23.953] [INFO] [PERF] ================================================================================[0m
+[00:57:23.953] [INFO] [PERF] Uptime: 3h 45m 0s[0m
+[00:57:23.954] [INFO] [PERF] Extension Calls: 0[0m
+[00:57:23.954] [INFO] [PERF] Calls per Second: 0.00[0m
+[00:57:23.954] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[00:57:23.954] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[00:57:23.955] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[00:57:23.955] [INFO] [PERF] [0m
+[00:57:23.955] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[00:57:23.955] [INFO] [PERF] ================================================================================[0m
+[01:02:23.951] [INFO] [PERF] 
+================================================================================[0m
+[01:02:23.953] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:02:23.953] [INFO] [PERF] ================================================================================[0m
+[01:02:23.953] [INFO] [PERF] Uptime: 3h 50m 0s[0m
+[01:02:23.953] [INFO] [PERF] Extension Calls: 0[0m
+[01:02:23.954] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:02:23.954] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:02:23.954] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:02:23.954] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:02:23.955] [INFO] [PERF] [0m
+[01:02:23.955] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:02:23.955] [INFO] [PERF] ================================================================================[0m
+[01:07:23.963] [INFO] [PERF] 
+================================================================================[0m
+[01:07:23.967] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:07:23.968] [INFO] [PERF] ================================================================================[0m
+[01:07:23.968] [INFO] [PERF] Uptime: 3h 55m 0s[0m
+[01:07:23.968] [INFO] [PERF] Extension Calls: 0[0m
+[01:07:23.968] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:07:23.968] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:07:23.969] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:07:23.969] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:07:23.969] [INFO] [PERF] [0m
+[01:07:23.969] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:07:23.969] [INFO] [PERF] ================================================================================[0m
+[01:12:23.969] [INFO] [PERF] 
+================================================================================[0m
+[01:12:23.972] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:12:23.973] [INFO] [PERF] ================================================================================[0m
+[01:12:23.973] [INFO] [PERF] Uptime: 4h 0m 0s[0m
+[01:12:23.973] [INFO] [PERF] Extension Calls: 0[0m
+[01:12:23.974] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:12:23.974] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:12:23.974] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:12:23.974] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:12:23.974] [INFO] [PERF] [0m
+[01:12:23.975] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:12:23.975] [INFO] [PERF] ================================================================================[0m
+[01:17:23.984] [INFO] [PERF] 
+================================================================================[0m
+[01:17:23.985] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:17:23.985] [INFO] [PERF] ================================================================================[0m
+[01:17:23.985] [INFO] [PERF] Uptime: 4h 5m 0s[0m
+[01:17:23.985] [INFO] [PERF] Extension Calls: 0[0m
+[01:17:23.985] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:17:23.986] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:17:23.986] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:17:23.986] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:17:23.986] [INFO] [PERF] [0m
+[01:17:23.986] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:17:23.986] [INFO] [PERF] ================================================================================[0m
+[01:22:23.991] [INFO] [PERF] 
+================================================================================[0m
+[01:22:23.995] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:22:23.995] [INFO] [PERF] ================================================================================[0m
+[01:22:23.995] [INFO] [PERF] Uptime: 4h 10m 0s[0m
+[01:22:23.995] [INFO] [PERF] Extension Calls: 0[0m
+[01:22:23.995] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:22:23.995] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:22:23.996] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:22:23.996] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:22:23.996] [INFO] [PERF] [0m
+[01:22:23.996] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:22:23.996] [INFO] [PERF] ================================================================================[0m
+[01:27:23.993] [INFO] [PERF] 
+================================================================================[0m
+[01:27:23.996] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:27:23.996] [INFO] [PERF] ================================================================================[0m
+[01:27:23.996] [INFO] [PERF] Uptime: 4h 15m 0s[0m
+[01:27:23.997] [INFO] [PERF] Extension Calls: 0[0m
+[01:27:23.997] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:27:23.997] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:27:23.997] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:27:23.997] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:27:23.997] [INFO] [PERF] [0m
+[01:27:23.997] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:27:23.997] [INFO] [PERF] ================================================================================[0m
+[01:32:24.007] [INFO] [PERF] 
+================================================================================[0m
+[01:32:24.011] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:32:24.012] [INFO] [PERF] ================================================================================[0m
+[01:32:24.012] [INFO] [PERF] Uptime: 4h 20m 0s[0m
+[01:32:24.012] [INFO] [PERF] Extension Calls: 0[0m
+[01:32:24.012] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:32:24.012] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:32:24.012] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:32:24.013] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:32:24.013] [INFO] [PERF] [0m
+[01:32:24.013] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:32:24.013] [INFO] [PERF] ================================================================================[0m
+[01:37:24.022] [INFO] [PERF] 
+================================================================================[0m
+[01:37:24.025] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:37:24.026] [INFO] [PERF] ================================================================================[0m
+[01:37:24.026] [INFO] [PERF] Uptime: 4h 25m 0s[0m
+[01:37:24.026] [INFO] [PERF] Extension Calls: 0[0m
+[01:37:24.026] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:37:24.026] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:37:24.027] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:37:24.027] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:37:24.027] [INFO] [PERF] [0m
+[01:37:24.027] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:37:24.027] [INFO] [PERF] ================================================================================[0m
+[01:42:24.026] [INFO] [PERF] 
+================================================================================[0m
+[01:42:24.029] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:42:24.029] [INFO] [PERF] ================================================================================[0m
+[01:42:24.029] [INFO] [PERF] Uptime: 4h 30m 0s[0m
+[01:42:24.029] [INFO] [PERF] Extension Calls: 0[0m
+[01:42:24.029] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:42:24.030] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:42:24.030] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:42:24.030] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:42:24.030] [INFO] [PERF] [0m
+[01:42:24.030] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:42:24.030] [INFO] [PERF] ================================================================================[0m
+[01:47:24.039] [INFO] [PERF] 
+================================================================================[0m
+[01:47:24.042] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:47:24.043] [INFO] [PERF] ================================================================================[0m
+[01:47:24.043] [INFO] [PERF] Uptime: 4h 35m 0s[0m
+[01:47:24.043] [INFO] [PERF] Extension Calls: 0[0m
+[01:47:24.043] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:47:24.043] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:47:24.044] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:47:24.044] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:47:24.044] [INFO] [PERF] [0m
+[01:47:24.044] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:47:24.044] [INFO] [PERF] ================================================================================[0m
+[01:52:24.054] [INFO] [PERF] 
+================================================================================[0m
+[01:52:24.058] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:52:24.059] [INFO] [PERF] ================================================================================[0m
+[01:52:24.059] [INFO] [PERF] Uptime: 4h 40m 0s[0m
+[01:52:24.059] [INFO] [PERF] Extension Calls: 0[0m
+[01:52:24.059] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:52:24.059] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:52:24.059] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:52:24.059] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:52:24.059] [INFO] [PERF] [0m
+[01:52:24.060] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:52:24.060] [INFO] [PERF] ================================================================================[0m
+[01:57:24.066] [INFO] [PERF] 
+================================================================================[0m
+[01:57:24.071] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[01:57:24.071] [INFO] [PERF] ================================================================================[0m
+[01:57:24.071] [INFO] [PERF] Uptime: 4h 45m 0s[0m
+[01:57:24.071] [INFO] [PERF] Extension Calls: 0[0m
+[01:57:24.071] [INFO] [PERF] Calls per Second: 0.00[0m
+[01:57:24.072] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[01:57:24.072] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[01:57:24.072] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[01:57:24.072] [INFO] [PERF] [0m
+[01:57:24.072] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[01:57:24.072] [INFO] [PERF] ================================================================================[0m
+[02:02:24.074] [INFO] [PERF] 
+================================================================================[0m
+[02:02:24.078] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:02:24.078] [INFO] [PERF] ================================================================================[0m
+[02:02:24.079] [INFO] [PERF] Uptime: 4h 50m 0s[0m
+[02:02:24.079] [INFO] [PERF] Extension Calls: 0[0m
+[02:02:24.079] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:02:24.079] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:02:24.079] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:02:24.079] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:02:24.079] [INFO] [PERF] [0m
+[02:02:24.080] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:02:24.080] [INFO] [PERF] ================================================================================[0m
+[02:07:24.081] [INFO] [PERF] 
+================================================================================[0m
+[02:07:24.082] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:07:24.082] [INFO] [PERF] ================================================================================[0m
+[02:07:24.083] [INFO] [PERF] Uptime: 4h 55m 0s[0m
+[02:07:24.083] [INFO] [PERF] Extension Calls: 0[0m
+[02:07:24.083] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:07:24.083] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:07:24.083] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:07:24.083] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:07:24.084] [INFO] [PERF] [0m
+[02:07:24.084] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:07:24.084] [INFO] [PERF] ================================================================================[0m
+[02:12:24.091] [INFO] [PERF] 
+================================================================================[0m
+[02:12:24.095] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:12:24.095] [INFO] [PERF] ================================================================================[0m
+[02:12:24.095] [INFO] [PERF] Uptime: 5h 0m 0s[0m
+[02:12:24.095] [INFO] [PERF] Extension Calls: 0[0m
+[02:12:24.095] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:12:24.095] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:12:24.096] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:12:24.096] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:12:24.096] [INFO] [PERF] [0m
+[02:12:24.096] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:12:24.096] [INFO] [PERF] ================================================================================[0m
+[02:17:24.103] [INFO] [PERF] 
+================================================================================[0m
+[02:17:24.104] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:17:24.104] [INFO] [PERF] ================================================================================[0m
+[02:17:24.105] [INFO] [PERF] Uptime: 5h 5m 0s[0m
+[02:17:24.105] [INFO] [PERF] Extension Calls: 0[0m
+[02:17:24.105] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:17:24.105] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:17:24.105] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:17:24.105] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:17:24.105] [INFO] [PERF] [0m
+[02:17:24.105] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:17:24.105] [INFO] [PERF] ================================================================================[0m
+[02:22:24.115] [INFO] [PERF] 
+================================================================================[0m
+[02:22:24.119] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:22:24.119] [INFO] [PERF] ================================================================================[0m
+[02:22:24.120] [INFO] [PERF] Uptime: 5h 10m 0s[0m
+[02:22:24.120] [INFO] [PERF] Extension Calls: 0[0m
+[02:22:24.120] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:22:24.120] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:22:24.120] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:22:24.120] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:22:24.121] [INFO] [PERF] [0m
+[02:22:24.121] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:22:24.121] [INFO] [PERF] ================================================================================[0m
+[02:27:24.129] [INFO] [PERF] 
+================================================================================[0m
+[02:27:24.133] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:27:24.133] [INFO] [PERF] ================================================================================[0m
+[02:27:24.133] [INFO] [PERF] Uptime: 5h 15m 0s[0m
+[02:27:24.134] [INFO] [PERF] Extension Calls: 0[0m
+[02:27:24.134] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:27:24.134] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:27:24.134] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:27:24.134] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:27:24.134] [INFO] [PERF] [0m
+[02:27:24.134] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:27:24.135] [INFO] [PERF] ================================================================================[0m
+[02:32:24.135] [INFO] [PERF] 
+================================================================================[0m
+[02:32:24.138] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:32:24.138] [INFO] [PERF] ================================================================================[0m
+[02:32:24.139] [INFO] [PERF] Uptime: 5h 20m 0s[0m
+[02:32:24.139] [INFO] [PERF] Extension Calls: 0[0m
+[02:32:24.139] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:32:24.139] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:32:24.139] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:32:24.139] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:32:24.139] [INFO] [PERF] [0m
+[02:32:24.139] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:32:24.140] [INFO] [PERF] ================================================================================[0m
+[02:37:24.138] [INFO] [PERF] 
+================================================================================[0m
+[02:37:24.142] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:37:24.142] [INFO] [PERF] ================================================================================[0m
+[02:37:24.142] [INFO] [PERF] Uptime: 5h 25m 0s[0m
+[02:37:24.142] [INFO] [PERF] Extension Calls: 0[0m
+[02:37:24.142] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:37:24.142] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:37:24.143] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:37:24.143] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:37:24.143] [INFO] [PERF] [0m
+[02:37:24.143] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:37:24.143] [INFO] [PERF] ================================================================================[0m
+[02:42:24.140] [INFO] [PERF] 
+================================================================================[0m
+[02:42:24.143] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:42:24.144] [INFO] [PERF] ================================================================================[0m
+[02:42:24.144] [INFO] [PERF] Uptime: 5h 30m 0s[0m
+[02:42:24.144] [INFO] [PERF] Extension Calls: 0[0m
+[02:42:24.144] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:42:24.145] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:42:24.145] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:42:24.145] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:42:24.145] [INFO] [PERF] [0m
+[02:42:24.145] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:42:24.145] [INFO] [PERF] ================================================================================[0m
+[02:47:24.152] [INFO] [PERF] 
+================================================================================[0m
+[02:47:24.156] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:47:24.157] [INFO] [PERF] ================================================================================[0m
+[02:47:24.157] [INFO] [PERF] Uptime: 5h 35m 0s[0m
+[02:47:24.157] [INFO] [PERF] Extension Calls: 0[0m
+[02:47:24.157] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:47:24.157] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:47:24.158] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:47:24.158] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:47:24.158] [INFO] [PERF] [0m
+[02:47:24.158] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:47:24.158] [INFO] [PERF] ================================================================================[0m
+[02:52:24.160] [INFO] [PERF] 
+================================================================================[0m
+[02:52:24.165] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:52:24.165] [INFO] [PERF] ================================================================================[0m
+[02:52:24.165] [INFO] [PERF] Uptime: 5h 40m 0s[0m
+[02:52:24.165] [INFO] [PERF] Extension Calls: 0[0m
+[02:52:24.165] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:52:24.165] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:52:24.165] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:52:24.166] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:52:24.166] [INFO] [PERF] [0m
+[02:52:24.166] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:52:24.166] [INFO] [PERF] ================================================================================[0m
+[02:57:24.176] [INFO] [PERF] 
+================================================================================[0m
+[02:57:24.180] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[02:57:24.180] [INFO] [PERF] ================================================================================[0m
+[02:57:24.181] [INFO] [PERF] Uptime: 5h 45m 0s[0m
+[02:57:24.181] [INFO] [PERF] Extension Calls: 0[0m
+[02:57:24.181] [INFO] [PERF] Calls per Second: 0.00[0m
+[02:57:24.181] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[02:57:24.181] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[02:57:24.181] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[02:57:24.181] [INFO] [PERF] [0m
+[02:57:24.181] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[02:57:24.181] [INFO] [PERF] ================================================================================[0m
+[03:02:24.190] [INFO] [PERF] 
+================================================================================[0m
+[03:02:24.194] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:02:24.194] [INFO] [PERF] ================================================================================[0m
+[03:02:24.195] [INFO] [PERF] Uptime: 5h 50m 0s[0m
+[03:02:24.195] [INFO] [PERF] Extension Calls: 0[0m
+[03:02:24.195] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:02:24.195] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:02:24.195] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:02:24.195] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:02:24.195] [INFO] [PERF] [0m
+[03:02:24.195] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:02:24.195] [INFO] [PERF] ================================================================================[0m
+[03:07:24.192] [INFO] [PERF] 
+================================================================================[0m
+[03:07:24.195] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:07:24.196] [INFO] [PERF] ================================================================================[0m
+[03:07:24.196] [INFO] [PERF] Uptime: 5h 55m 0s[0m
+[03:07:24.196] [INFO] [PERF] Extension Calls: 0[0m
+[03:07:24.196] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:07:24.196] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:07:24.196] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:07:24.196] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:07:24.197] [INFO] [PERF] [0m
+[03:07:24.197] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:07:24.197] [INFO] [PERF] ================================================================================[0m
+[03:12:24.199] [INFO] [PERF] 
+================================================================================[0m
+[03:12:24.203] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:12:24.203] [INFO] [PERF] ================================================================================[0m
+[03:12:24.203] [INFO] [PERF] Uptime: 6h 0m 0s[0m
+[03:12:24.204] [INFO] [PERF] Extension Calls: 0[0m
+[03:12:24.204] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:12:24.204] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:12:24.204] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:12:24.204] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:12:24.204] [INFO] [PERF] [0m
+[03:12:24.204] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:12:24.204] [INFO] [PERF] ================================================================================[0m
+[03:17:24.213] [INFO] [PERF] 
+================================================================================[0m
+[03:17:24.217] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:17:24.217] [INFO] [PERF] ================================================================================[0m
+[03:17:24.217] [INFO] [PERF] Uptime: 6h 5m 0s[0m
+[03:17:24.217] [INFO] [PERF] Extension Calls: 0[0m
+[03:17:24.217] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:17:24.217] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:17:24.217] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:17:24.217] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:17:24.218] [INFO] [PERF] [0m
+[03:17:24.218] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:17:24.218] [INFO] [PERF] ================================================================================[0m
+[03:22:24.213] [INFO] [PERF] 
+================================================================================[0m
+[03:22:24.217] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:22:24.217] [INFO] [PERF] ================================================================================[0m
+[03:22:24.217] [INFO] [PERF] Uptime: 6h 10m 0s[0m
+[03:22:24.217] [INFO] [PERF] Extension Calls: 0[0m
+[03:22:24.217] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:22:24.217] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:22:24.217] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:22:24.217] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:22:24.217] [INFO] [PERF] [0m
+[03:22:24.217] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:22:24.217] [INFO] [PERF] ================================================================================[0m
+[03:27:24.218] [INFO] [PERF] 
+================================================================================[0m
+[03:27:24.222] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:27:24.223] [INFO] [PERF] ================================================================================[0m
+[03:27:24.223] [INFO] [PERF] Uptime: 6h 15m 0s[0m
+[03:27:24.223] [INFO] [PERF] Extension Calls: 0[0m
+[03:27:24.223] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:27:24.223] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:27:24.223] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:27:24.223] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:27:24.223] [INFO] [PERF] [0m
+[03:27:24.223] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:27:24.224] [INFO] [PERF] ================================================================================[0m
+[03:32:24.220] [INFO] [PERF] 
+================================================================================[0m
+[03:32:24.224] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:32:24.225] [INFO] [PERF] ================================================================================[0m
+[03:32:24.225] [INFO] [PERF] Uptime: 6h 20m 0s[0m
+[03:32:24.225] [INFO] [PERF] Extension Calls: 0[0m
+[03:32:24.225] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:32:24.225] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:32:24.225] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:32:24.225] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:32:24.225] [INFO] [PERF] [0m
+[03:32:24.225] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:32:24.226] [INFO] [PERF] ================================================================================[0m
+[03:37:24.230] [INFO] [PERF] 
+================================================================================[0m
+[03:37:24.231] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:37:24.231] [INFO] [PERF] ================================================================================[0m
+[03:37:24.231] [INFO] [PERF] Uptime: 6h 25m 0s[0m
+[03:37:24.232] [INFO] [PERF] Extension Calls: 0[0m
+[03:37:24.232] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:37:24.232] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:37:24.232] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:37:24.232] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:37:24.232] [INFO] [PERF] [0m
+[03:37:24.233] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:37:24.233] [INFO] [PERF] ================================================================================[0m
+[03:42:24.240] [INFO] [PERF] 
+================================================================================[0m
+[03:42:24.244] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:42:24.245] [INFO] [PERF] ================================================================================[0m
+[03:42:24.245] [INFO] [PERF] Uptime: 6h 30m 0s[0m
+[03:42:24.245] [INFO] [PERF] Extension Calls: 0[0m
+[03:42:24.245] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:42:24.245] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:42:24.245] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:42:24.246] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:42:24.246] [INFO] [PERF] [0m
+[03:42:24.246] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:42:24.246] [INFO] [PERF] ================================================================================[0m
+[03:47:24.247] [INFO] [PERF] 
+================================================================================[0m
+[03:47:24.251] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:47:24.251] [INFO] [PERF] ================================================================================[0m
+[03:47:24.251] [INFO] [PERF] Uptime: 6h 35m 0s[0m
+[03:47:24.251] [INFO] [PERF] Extension Calls: 0[0m
+[03:47:24.251] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:47:24.251] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:47:24.251] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:47:24.251] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:47:24.251] [INFO] [PERF] [0m
+[03:47:24.251] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:47:24.251] [INFO] [PERF] ================================================================================[0m
+[03:52:24.253] [INFO] [PERF] 
+================================================================================[0m
+[03:52:24.257] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:52:24.257] [INFO] [PERF] ================================================================================[0m
+[03:52:24.257] [INFO] [PERF] Uptime: 6h 40m 0s[0m
+[03:52:24.257] [INFO] [PERF] Extension Calls: 0[0m
+[03:52:24.257] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:52:24.258] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:52:24.258] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:52:24.258] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:52:24.258] [INFO] [PERF] [0m
+[03:52:24.258] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:52:24.258] [INFO] [PERF] ================================================================================[0m
+[03:57:24.260] [INFO] [PERF] 
+================================================================================[0m
+[03:57:24.263] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[03:57:24.264] [INFO] [PERF] ================================================================================[0m
+[03:57:24.264] [INFO] [PERF] Uptime: 6h 45m 0s[0m
+[03:57:24.264] [INFO] [PERF] Extension Calls: 0[0m
+[03:57:24.264] [INFO] [PERF] Calls per Second: 0.00[0m
+[03:57:24.264] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[03:57:24.264] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[03:57:24.264] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[03:57:24.264] [INFO] [PERF] [0m
+[03:57:24.265] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[03:57:24.265] [INFO] [PERF] ================================================================================[0m
+[04:02:24.271] [INFO] [PERF] 
+================================================================================[0m
+[04:02:24.275] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:02:24.275] [INFO] [PERF] ================================================================================[0m
+[04:02:24.275] [INFO] [PERF] Uptime: 6h 50m 0s[0m
+[04:02:24.275] [INFO] [PERF] Extension Calls: 0[0m
+[04:02:24.275] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:02:24.275] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:02:24.275] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:02:24.275] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:02:24.275] [INFO] [PERF] [0m
+[04:02:24.275] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:02:24.276] [INFO] [PERF] ================================================================================[0m
+[04:07:24.281] [INFO] [PERF] 
+================================================================================[0m
+[04:07:24.285] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:07:24.286] [INFO] [PERF] ================================================================================[0m
+[04:07:24.286] [INFO] [PERF] Uptime: 6h 55m 0s[0m
+[04:07:24.287] [INFO] [PERF] Extension Calls: 0[0m
+[04:07:24.287] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:07:24.287] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:07:24.287] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:07:24.288] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:07:24.288] [INFO] [PERF] [0m
+[04:07:24.288] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:07:24.288] [INFO] [PERF] ================================================================================[0m
+[04:12:24.290] [INFO] [PERF] 
+================================================================================[0m
+[04:12:24.294] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:12:24.294] [INFO] [PERF] ================================================================================[0m
+[04:12:24.295] [INFO] [PERF] Uptime: 7h 0m 0s[0m
+[04:12:24.295] [INFO] [PERF] Extension Calls: 0[0m
+[04:12:24.295] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:12:24.295] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:12:24.295] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:12:24.295] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:12:24.295] [INFO] [PERF] [0m
+[04:12:24.295] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:12:24.296] [INFO] [PERF] ================================================================================[0m
+[04:17:24.301] [INFO] [PERF] 
+================================================================================[0m
+[04:17:24.302] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:17:24.302] [INFO] [PERF] ================================================================================[0m
+[04:17:24.302] [INFO] [PERF] Uptime: 7h 5m 0s[0m
+[04:17:24.302] [INFO] [PERF] Extension Calls: 0[0m
+[04:17:24.302] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:17:24.302] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:17:24.302] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:17:24.303] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:17:24.303] [INFO] [PERF] [0m
+[04:17:24.303] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:17:24.303] [INFO] [PERF] ================================================================================[0m
+[04:22:24.312] [INFO] [PERF] 
+================================================================================[0m
+[04:22:24.316] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:22:24.316] [INFO] [PERF] ================================================================================[0m
+[04:22:24.316] [INFO] [PERF] Uptime: 7h 10m 0s[0m
+[04:22:24.317] [INFO] [PERF] Extension Calls: 0[0m
+[04:22:24.317] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:22:24.317] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:22:24.317] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:22:24.317] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:22:24.317] [INFO] [PERF] [0m
+[04:22:24.317] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:22:24.317] [INFO] [PERF] ================================================================================[0m
+[04:27:24.322] [INFO] [PERF] 
+================================================================================[0m
+[04:27:24.325] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:27:24.326] [INFO] [PERF] ================================================================================[0m
+[04:27:24.326] [INFO] [PERF] Uptime: 7h 15m 0s[0m
+[04:27:24.326] [INFO] [PERF] Extension Calls: 0[0m
+[04:27:24.326] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:27:24.326] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:27:24.326] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:27:24.326] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:27:24.327] [INFO] [PERF] [0m
+[04:27:24.327] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:27:24.327] [INFO] [PERF] ================================================================================[0m
+[04:32:24.332] [INFO] [PERF] 
+================================================================================[0m
+[04:32:24.364] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:32:24.364] [INFO] [PERF] ================================================================================[0m
+[04:32:24.365] [INFO] [PERF] Uptime: 7h 20m 0s[0m
+[04:32:24.365] [INFO] [PERF] Extension Calls: 0[0m
+[04:32:24.365] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:32:24.365] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:32:24.365] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:32:24.365] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:32:24.366] [INFO] [PERF] [0m
+[04:32:24.366] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:32:24.366] [INFO] [PERF] ================================================================================[0m
+[04:37:24.340] [INFO] [PERF] 
+================================================================================[0m
+[04:37:24.344] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:37:24.344] [INFO] [PERF] ================================================================================[0m
+[04:37:24.344] [INFO] [PERF] Uptime: 7h 25m 0s[0m
+[04:37:24.344] [INFO] [PERF] Extension Calls: 0[0m
+[04:37:24.344] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:37:24.345] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:37:24.345] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:37:24.345] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:37:24.345] [INFO] [PERF] [0m
+[04:37:24.345] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:37:24.345] [INFO] [PERF] ================================================================================[0m
+[04:42:24.342] [INFO] [PERF] 
+================================================================================[0m
+[04:42:24.346] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:42:24.346] [INFO] [PERF] ================================================================================[0m
+[04:42:24.346] [INFO] [PERF] Uptime: 7h 30m 0s[0m
+[04:42:24.346] [INFO] [PERF] Extension Calls: 0[0m
+[04:42:24.346] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:42:24.347] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:42:24.347] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:42:24.347] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:42:24.347] [INFO] [PERF] [0m
+[04:42:24.347] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:42:24.347] [INFO] [PERF] ================================================================================[0m
+[04:47:24.348] [INFO] [PERF] 
+================================================================================[0m
+[04:47:24.351] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:47:24.352] [INFO] [PERF] ================================================================================[0m
+[04:47:24.352] [INFO] [PERF] Uptime: 7h 35m 0s[0m
+[04:47:24.352] [INFO] [PERF] Extension Calls: 0[0m
+[04:47:24.352] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:47:24.352] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:47:24.352] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:47:24.352] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:47:24.352] [INFO] [PERF] [0m
+[04:47:24.352] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:47:24.352] [INFO] [PERF] ================================================================================[0m
+[04:52:24.361] [INFO] [PERF] 
+================================================================================[0m
+[04:52:24.365] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:52:24.366] [INFO] [PERF] ================================================================================[0m
+[04:52:24.366] [INFO] [PERF] Uptime: 7h 40m 0s[0m
+[04:52:24.366] [INFO] [PERF] Extension Calls: 0[0m
+[04:52:24.366] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:52:24.366] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:52:24.366] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:52:24.366] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:52:24.366] [INFO] [PERF] [0m
+[04:52:24.367] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:52:24.367] [INFO] [PERF] ================================================================================[0m
+[04:57:24.374] [INFO] [PERF] 
+================================================================================[0m
+[04:57:24.378] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[04:57:24.378] [INFO] [PERF] ================================================================================[0m
+[04:57:24.378] [INFO] [PERF] Uptime: 7h 45m 0s[0m
+[04:57:24.379] [INFO] [PERF] Extension Calls: 0[0m
+[04:57:24.379] [INFO] [PERF] Calls per Second: 0.00[0m
+[04:57:24.379] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[04:57:24.379] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[04:57:24.379] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[04:57:24.379] [INFO] [PERF] [0m
+[04:57:24.379] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[04:57:24.380] [INFO] [PERF] ================================================================================[0m
+[05:02:24.382] [INFO] [PERF] 
+================================================================================[0m
+[05:02:24.414] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[05:02:24.414] [INFO] [PERF] ================================================================================[0m
+[05:02:24.414] [INFO] [PERF] Uptime: 7h 50m 0s[0m
+[05:02:24.415] [INFO] [PERF] Extension Calls: 0[0m
+[05:02:24.415] [INFO] [PERF] Calls per Second: 0.00[0m
+[05:02:24.415] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[05:02:24.415] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[05:02:24.415] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[05:02:24.415] [INFO] [PERF] [0m
+[05:02:24.415] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[05:02:24.415] [INFO] [PERF] ================================================================================[0m
+[05:07:24.382] [INFO] [PERF] 
+================================================================================[0m
+[05:07:24.385] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[05:07:24.386] [INFO] [PERF] ================================================================================[0m
+[05:07:24.386] [INFO] [PERF] Uptime: 7h 55m 0s[0m
+[05:07:24.386] [INFO] [PERF] Extension Calls: 0[0m
+[05:07:24.386] [INFO] [PERF] Calls per Second: 0.00[0m
+[05:07:24.386] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[05:07:24.386] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[05:07:24.386] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[05:07:24.386] [INFO] [PERF] [0m
+[05:07:24.387] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[05:07:24.387] [INFO] [PERF] ================================================================================[0m
+[05:12:24.385] [INFO] [PERF] 
+================================================================================[0m
+[05:12:24.386] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[05:12:24.386] [INFO] [PERF] ================================================================================[0m
+[05:12:24.386] [INFO] [PERF] Uptime: 8h 0m 0s[0m
+[05:12:24.386] [INFO] [PERF] Extension Calls: 0[0m
+[05:12:24.386] [INFO] [PERF] Calls per Second: 0.00[0m
+[05:12:24.386] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[05:12:24.386] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[05:12:24.387] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[05:12:24.387] [INFO] [PERF] [0m
+[05:12:24.387] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[05:12:24.387] [INFO] [PERF] ================================================================================[0m
+[05:17:24.390] [INFO] [PERF] 
+================================================================================[0m
+[05:17:24.391] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[05:17:24.391] [INFO] [PERF] ================================================================================[0m
+[05:17:24.392] [INFO] [PERF] Uptime: 8h 5m 0s[0m
+[05:17:24.392] [INFO] [PERF] Extension Calls: 0[0m
+[05:17:24.392] [INFO] [PERF] Calls per Second: 0.00[0m
+[05:17:24.392] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[05:17:24.392] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[05:17:24.392] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[05:17:24.393] [INFO] [PERF] [0m
+[05:17:24.393] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[05:17:24.393] [INFO] [PERF] ================================================================================[0m
+[05:22:24.403] [INFO] [PERF] 
+================================================================================[0m
+[05:22:24.407] [INFO] [PERF] EXTENSION BYPASS PERFORMANCE REPORT[0m
+[05:22:24.407] [INFO] [PERF] ================================================================================[0m
+[05:22:24.408] [INFO] [PERF] Uptime: 8h 10m 0s[0m
+[05:22:24.408] [INFO] [PERF] Extension Calls: 0[0m
+[05:22:24.408] [INFO] [PERF] Calls per Second: 0.00[0m
+[05:22:24.408] [INFO] [PERF] Average Processing Time: 0.00ms[0m
+[05:22:24.408] [INFO] [PERF] Peak Processing Time: 0ms[0m
+[05:22:24.408] [INFO] [PERF] Error Count: 0 (NaN%)[0m
+[05:22:24.408] [INFO] [PERF] [0m
+[05:22:24.409] [INFO] [PERF] TOP 5 EXTENSIONS:[0m
+[05:22:24.409] [INFO] [PERF] ================================================================================[0m

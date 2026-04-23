@@ -1,0 +1,40 @@
+[32m[2026-04-17 13:43:08.253] [INFO] [MAIN][0m Starting SmartFoxServer Pro 1.6.6 Node.js implementation
+[32m[2026-04-17 13:43:08.254] [INFO] [SERVER][0m Initializing SmartFoxServer Pro 1.6.6
+[34m[2026-04-17 13:43:08.254] [DEBUG] [SERVER][0m Core data structures initialized
+[32m[2026-04-17 13:43:08.254] [INFO] [DB][0m Initializing database connection
+[34m[2026-04-17 13:43:08.254] [DEBUG] [DB][0m Creating PostgreSQL client
+[34m[2026-04-17 13:43:08.255] [DEBUG] [DB][0m Connecting to database...
+[32m[2026-04-17 13:43:08.258] [INFO] [SERVER][0m Initializing default rooms
+[32m[2026-04-17 13:43:08.258] [INFO] [SERVER][0m No rooms found in database; creating built-in default rooms
+[34m[2026-04-17 13:43:08.258] [DEBUG] [SERVER][0m Creating 8 default rooms
+[32m[2026-04-17 13:43:08.259] [INFO] [SERVER][0m Successfully created 8 default rooms
+[32m[2026-04-17 13:43:08.259] [INFO] [SERVER][0m Starting socket server
+[32m[2026-04-17 13:43:08.260] [INFO] [SERVER][0m Starting performance monitoring
+[32m[2026-04-17 13:43:08.261] [INFO] [SERVER][0m SmartFoxServer Pro 1.6.6 Node.js implementation started successfully
+[32m[2026-04-17 13:43:08.261] [INFO] [SERVER][0m Socket server listening on port 9339
+[32m[2026-04-17 13:43:08.261] [INFO] [SERVER][0m HTTP server listening on port 8766
+[32m[2026-04-17 13:43:08.261] [INFO] [SERVER][0m Debug mode enabled - Level: DEBUG
+[32m[2026-04-17 13:43:08.261] [INFO] [MAIN][0m 🚀 SmartFoxServer Pro 1.6.6 Node.js implementation is running!
+[32m[2026-04-17 13:43:08.261] [INFO] [MAIN][0m 📡 Socket server ready for Flash clients
+[32m[2026-04-17 13:43:08.261] [INFO] [MAIN][0m 🌐 HTTP server ready for polling connections
+[32m[2026-04-17 13:43:08.261] [INFO] [MAIN][0m 🔧 Debug logging enabled with comprehensive monitoring
+[32m[2026-04-17 13:43:08.261] [INFO] [MAIN][0m ⏹️  Use Ctrl+C to stop the server
+[32m[13:43:08.261] [INFO] [DEBUG] Extension debugging system initialized[0m
+[13:43:08.261] [INFO] [DEBUG] Debug level: 2 (0=errors, 1=basic, 2=detailed, 3=verbose)[0m
+[13:43:08.261] [INFO] [DEBUG] Performance reporting will occur every 5 minutes[0m
+[32m[2026-04-17 13:43:08.261] [INFO] [SERVER][0m Socket server listening on port 9339
+[31m[1m[2026-04-17 13:43:08.263] [ERROR] [DB][0m Database connection failed
+[33m[2026-04-17 13:43:08.263] [WARN] [DB][0m Server will continue without database functionality
+[32m[2026-04-17 13:43:12.266] [INFO] [HTTP][0m GET request: /play
+[32m[2026-04-17 13:43:12.306] [INFO] [HTTP][0m GET request: /shell.swf
+[32m[2026-04-17 13:43:12.307] [INFO] [HTTP][0m Served static file /shell.swf
+[32m[2026-04-17 13:43:12.344] [INFO] [HTTP][0m GET request: /conf/urls.xml
+[32m[2026-04-17 13:43:12.345] [INFO] [HTTP][0m Served (cleaned) /conf/urls.xml
+[32m[2026-04-17 13:43:12.377] [INFO] [HTTP][0m GET request: /conf/urls.xml
+[32m[2026-04-17 13:43:12.378] [INFO] [HTTP][0m Served (cleaned) /conf/urls.xml
+[32m[2026-04-17 13:43:12.407] [INFO] [HTTP][0m GET request: /conf/urls_general.xml
+[32m[2026-04-17 13:43:12.408] [INFO] [HTTP][0m Served (cleaned) /conf/urls_general.xml
+[32m[2026-04-17 13:43:12.440] [INFO] [HTTP][0m POST request: /ekoloko-web/login.action
+[32m[2026-04-17 13:43:12.441] [INFO] [WEB][0m login.action → ["login_ok_ranger","jo7qsqnix4hmo2ykq49"]
+[32m[2026-04-17 13:43:12.474] [INFO] [HTTP][0m POST request: /ekoloko-web/register.action
+[32m[2026-04-17 13:43:12.475] [INFO] [WEB][0m register.action → ["username_bad_digit_count"]

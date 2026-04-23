@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>אקולוקו - Ekoloko</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1a5f2a 0%, #2d8f4e 50%, #1a5f2a 100%);
+      min-height: 100vh;
+      color: #333;
+    }
+    .container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+    h1 {
+      text-align: center;
+      color: #fff;
+      font-size: 3em;
+      margin-bottom: 30px;
+      text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+      font-family: 'Comic Sans MS', cursive;
+    }
+    .panel {
+      background: rgba(255,255,255,0.95);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+      margin-bottom: 20px;
+    }
+    .auth-panel { max-width: 450px; margin: 50px auto; }
+    input {
+      width: 100%;
+      padding: 15px;
+      margin: 8px 0;
+      border: 2px solid #ddd;
+      border-radius: 12px;
+      font-size: 16px;
+      transition: all 0.3s;
+    }
+    input:focus { outline: none; border-color: #2d8f4e; }
+    button {
+      padding: 15px 30px;
+      background: linear-gradient(135deg, #1a5f2a 0%, #2d8f4e 100%);
+      border: none;
+      border-radius: 12px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.3s;
+      margin: 5px;
+    }
+    button:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(45,143,78,0.4); }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    .tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+    .tab {
+      flex: 1;
+      padding: 15px;
+      background: #e8e8e8;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: all 0.3s;
+    }
+    .tab.active { background: linear-gradient(135deg, #1a5f2a 0%, #2d8f4e 100%); color: white; }
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .room-card {
+      background: linear-gradient(135deg, #f8fff8 0%, #e8f5e8 100%);
+      padding: 25px;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: all 0.3s;
+      border: 3px solid transparent;
+    }
+    .room-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      border-color: #2d8f4e;
+    }
+    .room-card.full { opacity: 0.6; cursor: not-allowed; }
+    .room-card h3 { color: #1a5f2a; margin-bottom: 10px; font-size: 1.3em; }
+    .room-card .players { color: #666; font-size: 14px; margin: 5px 0; }
+    .room-card .iw-name { color: #2d8f4e; font-size: 14px; font-weight: bold; margin-top: 5px; }
+    .room-card .newbie-badge {
+      background: #ffd700;
+      color: #333;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      display: inline-block;
+      margin-top: 8px;
+    }
+    .user-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(135deg, #1a5f2a 0%, #2d8f4e 100%);
+      padding: 25px;
+      border-radius: 15px;
+      color: white;
+      margin-bottom: 20px;
+    }
+    .user-stats { display: flex; gap: 40px; }
+    .stat { text-align: center; }
+    .stat-value { font-size: 28px; font-weight: bold; }
+    .stat-label { font-size: 13px; opacity: 0.9; }
+    .game-area { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; }
+    .players-panel { background: #f8fff8; padding: 20px; border-radius: 15px; }
+    .players-panel h3 { color: #1a5f2a; margin-bottom: 15px; text-align: center; }
+    .player-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      background: white;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .avatar {
+      width: 45px;
+      height: 45px;
+      background: linear-gradient(135deg, #1a5f2a 0%, #2d8f4e 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .chat-panel { display: flex; flex-direction: column; }
+    .chat-messages {
+      flex: 1;
+      min-height: 400px;
+      background: #f8fff8;
+      padding: 20px;
+      border-radius: 15px;
+      overflow-y: auto;
+      margin-bottom: 15px;
+    }
+    .chat-message {
+      padding: 12px 15px;
+      background: white;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .chat-message .username { font-weight: bold; color: #1a5f2a; }
+    .chat-message .time { font-size: 11px; color: #999; margin-left: 10px; }
+    .chat-message .text { margin-top: 5px; color: #444; }
+    .chat-input { display: flex; gap: 10px; }
+    .chat-input input { flex: 1; margin: 0; }
+    .chat-input button { width: 120px; }
+    .hidden { display: none !important; }
+    .message {
+      text-align: center;
+      padding: 12px;
+      border-radius: 10px;
+      margin: 10px 0;
+      animation: fadeIn 0.3s ease;
+    }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+    .message.error { background: #ffe0e0; color: #c00; border: 2px solid #ffcccc; }
+    .message.success { background: #e0ffe0; color: #070; border: 2px solid #ccffcc; }
+    .message.info { background: #e0f0ff; color: #007; border: 2px solid #cce0ff; }
+    .header-actions { display: flex; gap: 10px; }
+    .back-btn { background: #666; }
+    .logout-btn { background: #c0392b; }
+    .level-badge {
+      background: #ffd700;
+      color: #333;
+      padding: 2px 8px;
+      border-radius: 10px;
+      font-size: 12px;
+      margin-right: 8px;
+    }
+    @media (max-width: 900px) {
+      .game-area { grid-template-columns: 1fr; }
+      .user-stats { gap: 20px; }
+      .stat-value { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🌿 אקולוקו 🌿</h1>
+
+    <div id="authPanel" class="panel auth-panel">
+      <div class="tabs">
+        <button class="tab active" onclick="showTab('login')">התחברות</button>
+        <button class="tab" onclick="showTab('register')">הרשמה</button>
+      </div>
+      <div id="authMessage"></div>
+      <div id="loginForm">
+        <input type="text" id="loginUsername" placeholder="שם משתמש">
+        <input type="password" id="loginPassword" placeholder="סיסמה">
+        <button onclick="handleLogin()">התחבר</button>
+      </div>
+      <div id="registerForm" class="hidden">
+        <input type="text" id="registerUsername" placeholder="שם משתמש">
+        <input type="password" id="registerPassword" placeholder="סיסמה">
+        <input type="email" id="registerEmail" placeholder="אימייל (אופציונלי)">
+        <button onclick="handleRegister()">הירשם</button>
+      </div>
+    </div>
+
+    <div id="gamePanel" class="panel hidden">
+      <div class="user-info">
+        <div>
+          <h2 id="welcomeUser">שלום!</h2>
+        </div>
+        <div class="user-stats">
+          <div class="stat">
+            <div class="stat-value" id="userLevel">1</div>
+            <div class="stat-label">רמה</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" id="userExp">0</div>
+            <div class="stat-label">ניסיון</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" id="userCoins">100</div>
+            <div class="stat-label">מטבעות</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" id="userItems">0</div>
+            <div class="stat-label">פריטים</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button onclick="handleLogout()" class="logout-btn">יציאה</button>
+        </div>
+      </div>
+
+      <div id="roomsSection">
+        <h2 style="color: #1a5f2a; margin-bottom: 15px;">בחר חדר</h2>
+        <div id="roomsList" class="rooms-grid"></div>
+      </div>
+
+      <div id="gameArea" class="game-area hidden">
+        <div class="players-panel">
+          <h3>שחקנים בחדר <span id="roomPlayerCount"></span></h3>
+          <div id="playersList"></div>
+        </div>
+        <div class="chat-panel">
+          <h3 id="currentRoomName" style="color: #1a5f2a; margin-bottom: 10px;">צ'אט החדר</h3>
+          <div id="chatMessages" class="chat-messages"></div>
+          <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="כתוב הודעה..." onkeypress="if(event.key==='Enter')sendChat()">
+            <button onclick="sendChat()">שלח</button>
+          </div>
+          <button onclick="handleLeaveRoom()" class="back-btn" style="margin-top: 15px; width: 100%;">חזרה לרשימת חדרים</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let ws = null;
+    let currentUser = null;
+    let currentRoom = null;
+    let reconnectAttempts = 0;
+    const MAX_RECONNECT = 5;
+
+    function showTab(tab) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      event.target.classList.add('active');
+      document.getElementById('loginForm').classList.toggle('hidden', tab !== 'login');
+      document.getElementById('registerForm').classList.toggle('hidden', tab !== 'register');
+    }
+
+    function connect() {
+      const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+      ws = new WebSocket(`${protocol}//${window.location.host}`);
+
+      ws.onopen = () => {
+        console.log('Connected');
+        reconnectAttempts = 0;
+      };
+
+      ws.onmessage = (event) => {
+        const msg = JSON.parse(event.data);
+        handleMessage(msg);
+      };
+
+      ws.onclose = () => {
+        console.log('Disconnected');
+        if (reconnectAttempts < MAX_RECONNECT && currentUser) {
+          reconnectAttempts++;
+          setTimeout(connect, 2000 * reconnectAttempts);
+        }
+      };
+
+      ws.onerror = (error) => console.error('WebSocket error:', error);
+    }
+
+    function handleMessage(msg) {
+      switch (msg.type) {
+        case 'login_success':
+          currentUser = msg.user;
+          showGamePanel();
+          loadRooms();
+          break;
+        case 'register_success':
+          currentUser = msg.user;
+          showGamePanel();
+          loadRooms();
+          showMessage('נרשמת בהצלחה!', 'success');
+          break;
+        case 'login_error':
+        case 'register_error':
+          showMessage(msg.message, 'error');
+          break;
+        case 'rooms_list':
+          displayRooms(msg.rooms);
+          break;
+        case 'room_joined':
+          currentRoom = msg;
+          document.getElementById('roomsSection').classList.add('hidden');
+          document.getElementById('gameArea').classList.remove('hidden');
+          document.getElementById('currentRoomName').textContent = msg.room.name_iw || msg.room.name;
+          document.getElementById('roomPlayerCount').textContent = `(${msg.players.length})`;
+          displayPlayers(msg.players);
+          loadChatHistory(msg.chatHistory);
+          showMessage(`ברוך הבא ל${msg.room.name_iw || msg.room.name}!`, 'info');
+          break;
+        case 'room_left':
+          currentRoom = null;
+          document.getElementById('roomsSection').classList.remove('hidden');
+          document.getElementById('gameArea').classList.add('hidden');
+          loadRooms();
+          break;
+        case 'player_joined':
+          if (currentRoom) {
+            currentRoom.players.push(msg.player);
+            displayPlayers(currentRoom.players);
+            document.getElementById('roomPlayerCount').textContent = `(${currentRoom.players.length})`;
+            addSystemMessage(`${msg.player.username} הצטרף לחדר`);
+          }
+          break;
+        case 'player_left':
+          if (currentRoom) {
+            currentRoom.players = currentRoom.players.filter(p => p.odId !== msg.odId);
+            displayPlayers(currentRoom.players);
+            document.getElementById('roomPlayerCount').textContent = `(${currentRoom.players.length})`;
+            addSystemMessage(`${msg.username} עזב את החדר`);
+          }
+          break;
+        case 'chat_message':
+          addChatMessage(msg);
+          break;
+        case 'player_moved':
+          if (currentRoom) {
+            const player = currentRoom.players.find(p => p.odId === msg.odId);
+            if (player) {
+              player.x = msg.x;
+              player.y = msg.y;
+            }
+          }
+          break;
+        case 'level_up':
+          currentUser.level = msg.newLevel;
+          currentUser.experience = msg.newExperience;
+          updateUserStats();
+          showMessage(`🎉 הגעת לרמה ${msg.newLevel}!`, 'success');
+          break;
+        case 'item_received':
+          showMessage(`${msg.fromUsername} שלח לך פריט!`, 'success');
+          if (currentUser) currentUser.items.push(msg.item);
+          updateUserStats();
+          break;
+        case 'item_used':
+          if (msg.reward) {
+            if (msg.reward.type === 'coins') {
+              currentUser.coins += msg.reward.amount;
+              showMessage(`קיבלת ${msg.reward.amount} מטבעות!`, 'success');
+            } else if (msg.reward.type === 'experience') {
+              currentUser.experience += msg.reward.amount;
+              showMessage(`קיבלת ${msg.reward.amount} ניסיון!`, 'success');
+            }
+          } else if (msg.effect) {
+            showMessage(msg.effect, 'info');
+          }
+          updateUserStats();
+          break;
+        case 'error':
+          showMessage(msg.message, 'error');
+          break;
+        case 'room_notification':
+          showMessage(msg.message, 'info');
+          break;
+      }
+    }
+
+    function handleLogin() {
+      const username = document.getElementById('loginUsername').value.trim();
+      const password = document.getElementById('loginPassword').value;
+
+      if (!username || !password) {
+        showMessage('נא למלא את כל השדות', 'error');
+        return;
+      }
+
+      ws.send(JSON.stringify({ action: 'login', username, password }));
+    }
+
+    function handleRegister() {
+      const username = document.getElementById('registerUsername').value.trim();
+      const password = document.getElementById('registerPassword').value;
+      const email = document.getElementById('registerEmail').value.trim();
+
+      if (!username || !password) {
+        showMessage('נא למלא את כל השדות', 'error');
+        return;
+      }
+
+      if (username.length < 3) {
+        showMessage('שם משתמש חייב להיות לפחות 3 תווים', 'error');
+        return;
+      }
+
+      ws.send(JSON.stringify({ action: 'register', username, password, email }));
+    }
+
+    function handleLogout() {
+      if (ws && ws.readyState === WebSocket.OPEN) {
+        ws.send(JSON.stringify({ action: 'leave_room' }));
+      }
+      currentUser = null;
+      currentRoom = null;
+      document.getElementById('authPanel').classList.remove('hidden');
+      document.getElementById('gamePanel').classList.add('hidden');
+      if (ws) ws.close();
+    }
+
+    function handleLeaveRoom() {
+      if (ws && ws.readyState === WebSocket.OPEN) {
+        ws.send(JSON.stringify({ action: 'leave_room' }));
+      }
+    }
+
+    function showGamePanel() {
+      document.getElementById('authPanel').classList.add('hidden');
+      document.getElementById('gamePanel').classList.remove('hidden');
+      document.getElementById('welcomeUser').textContent = `שלום, ${currentUser.username}`;
+      updateUserStats();
+    }
+
+    function updateUserStats() {
+      if (currentUser) {
+        document.getElementById('userLevel').textContent = currentUser.level;
+        document.getElementById('userExp').textContent = currentUser.experience;
+        document.getElementById('userCoins').textContent = currentUser.coins;
+        document.getElementById('userItems').textContent = currentUser.items ? currentUser.items.length : 0;
+      }
+    }
+
+    function loadRooms() {
+      if (ws && ws.readyState === WebSocket.OPEN) {
+        ws.send(JSON.stringify({ action: 'get_rooms' }));
+      }
+    }
+
+    function displayRooms(rooms) {
+      const container = document.getElementById('roomsList');
+      container.innerHTML = rooms.map(room => `
+        <div class="room-card ${room.isFull ? 'full' : ''}" onclick="${room.isFull ? '' : `joinRoom(${room.id})`}">
+          <h3>${room.name}</h3>
+          <div class="iw-name">${room.name_iw || ''}</div>
+          <div class="players">${room.playerCount}/${room.maxPlayers} שחקנים</div>
+          ${room.isNewbie ? '<span class="newbie-badge">למתחילים</span>' : ''}
+        </div>
+      `).join('');
+    }
+
+    function joinRoom(roomId) {
+      if (ws && ws.readyState === WebSocket.OPEN) {
+        ws.send(JSON.stringify({ action: 'join_room', roomId }));
+      }
+    }
+
+    function displayPlayers(players) {
+      const container = document.getElementById('playersList');
+      container.innerHTML = players.map(p => `
+        <div class="player-item">
+          <div class="avatar">${p.username.charAt(0).toUpperCase()}</div>
+          <div>
+            <div><span class="level-badge">${p.level}</span>${p.username}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function loadChatHistory(history) {
+      const container = document.getElementById('chatMessages');
+      container.innerHTML = '';
+      history.forEach(msg => addChatMessage(msg, false));
+    }
+
+    function sendChat() {
+      const input = document.getElementById('chatInput');
+      const message = input.value.trim();
+
+      if (!message || !currentRoom) return;
+
+      ws.send(JSON.stringify({ action: 'chat', message }));
+      input.value = '';
+    }
+
+    function addChatMessage(msg, scroll = true) {
+      const container = document.getElementById('chatMessages');
+      const div = document.createElement('div');
+      div.className = 'chat-message';
+      const time = new Date(msg.timestamp).toLocaleTimeString('he-IL', { hour: '2-digit', minute: '2-digit' });
+      div.innerHTML = `
+        <span class="username">${msg.username}</span>
+        <span class="time">${time}</span>
+        <div class="text">${escapeHtml(msg.message)}</div>
+      `;
+      container.appendChild(div);
+      if (scroll) container.scrollTop = container.scrollHeight;
+    }
+
+    function addSystemMessage(text) {
+      const container = document.getElementById('chatMessages');
+      const div = document.createElement('div');
+      div.className = 'chat-message';
+      div.style.background = '#e8f5e8';
+      div.style.textAlign = 'center';
+      div.style.color = '#666';
+      div.innerHTML = `<div class="text">${text}</div>`;
+      container.appendChild(div);
+      container.scrollTop = container.scrollHeight;
+    }
+
+    function showMessage(text, type) {
+      const container = document.getElementById('authMessage');
+      if (!container) return;
+      container.innerHTML = `<div class="message ${type}">${text}</div>`;
+      setTimeout(() => container.innerHTML = '', 4000);
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    connect();
+  </script>
+</body>
+</html>

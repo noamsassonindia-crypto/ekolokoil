@@ -1,0 +1,10 @@
+╔═══════════════════════════════════════════════════════╗
+║       EKOLOKO SMARTFOX SERVER v1.0                    ║
+╠═══════════════════════════════════════════════════════╣
+║  TCP Port:    9339 (SmartFox Protocol)             ║
+║  HTTP Port:   8080 (BlueBox/HTTP)                 ║
+║  Channels:    24 rooms available                   ║
+║  Zones:       3 zones configured                     ║
+╚═══════════════════════════════════════════════════════╝
+HTTP API running on port 8080
+Original game: http://127.0.0.1:8080/

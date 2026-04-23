@@ -1,0 +1,40 @@
+﻿<items>
+  <hair>
+    <item type="1" ordinal="50504" id="50504" inventoryType="1"/>
+    <item type="1" ordinal="50601" id="50601" inventoryType="1"/>
+    <item type="1" ordinal="50804" id="50804" inventoryType="1"/>
+  </hair>
+  <shirt>
+    <item type="4" ordinal="10201" id="10201" inventoryType="4"/>
+    <item type="4" ordinal="10206" id="10206" inventoryType="4"/>
+    <item type="4" ordinal="10207" id="10207" inventoryType="4"/>
+    <item type="4" ordinal="10210" id="10210" inventoryType="4"/>
+    <item type="4" ordinal="10213" id="10213" inventoryType="4"/>
+    <item type="4" ordinal="10215" id="10215" inventoryType="4"/>
+    <item type="4" ordinal="10219" id="10219" inventoryType="4"/>
+    <item type="4" ordinal="10401" id="10401" inventoryType="4"/>
+    <item type="4" ordinal="10404" id="10404" inventoryType="4"/>
+  </shirt>
+  <pants>
+    <item type="6" ordinal="10401" id="10401" inventoryType="6"/>
+    <item type="6" ordinal="10407" id="10407" inventoryType="6"/>
+    <item type="6" ordinal="10410" id="10410" inventoryType="6"/>
+    <item type="6" ordinal="10413" id="10413" inventoryType="6"/>
+    <item type="6" ordinal="10415" id="10415" inventoryType="6"/>
+    <item type="6" ordinal="10417" id="10417" inventoryType="6"/>
+    <item type="6" ordinal="10420" id="10420" inventoryType="6"/>
+    <item type="6" ordinal="10423" id="10423" inventoryType="6"/>
+  </pants>
+  <shoes>
+    <item type="7" ordinal="10104" id="10104" inventoryType="7"/>
+    <item type="7" ordinal="10106" id="10106" inventoryType="7"/>
+    <item type="7" ordinal="10110" id="10110" inventoryType="7"/>
+    <item type="7" ordinal="10117" id="10117" inventoryType="7"/>
+    <item type="7" ordinal="10119" id="10119" inventoryType="7"/>
+    <item type="7" ordinal="10122" id="10122" inventoryType="7"/>
+    <item type="7" ordinal="10127" id="10127" inventoryType="7"/>
+    <item type="7" ordinal="10128" id="10128" inventoryType="7"/>
+    <item type="7" ordinal="10301" id="10301" inventoryType="7"/>
+    <item type="7" ordinal="10323" id="10323" inventoryType="7"/>
+  </shoes>
+</items>

@@ -1,0 +1,17 @@
+{
+  "name": "ekoloko-sfs-server",
+  "version": "1.0.0",
+  "description": "SmartFoxServer Compatible Game Server for Ekoloko",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "sql.js": "^1.14.1",
+    "uuid": "^9.0.0",
+    "ws": "^8.14.2"
+  }
+}

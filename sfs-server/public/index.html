@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekoloko SFS Client</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: linear-gradient(135deg, #1a5f2a, #2d8f4e);
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container { max-width: 1400px; margin: 0 auto; }
+    h1 { color: white; text-align: center; margin-bottom: 20px; }
+    .panel {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      margin-bottom: 20px;
+    }
+    .login-form { max-width: 400px; margin: 50px auto; }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+    button {
+      padding: 12px 25px;
+      background: linear-gradient(135deg, #1a5f2a, #2d8f4e);
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    button:hover { transform: translateY(-2px); }
+    .hidden { display: none; }
+    .game-area { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; }
+    .rooms-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; }
+    .room-card {
+      background: #f5f5f5;
+      padding: 20px;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .room-card:hover { background: #e8e8e8; transform: translateY(-3px); }
+    .players-list { background: #f5f5f5; padding: 15px; border-radius: 15px; }
+    .player-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      background: white;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+    .chat-messages {
+      height: 400px;
+      overflow-y: auto;
+      background: #f5f5f5;
+      padding: 15px;
+      border-radius: 15px;
+      margin-bottom: 10px;
+    }
+    .message { padding: 8px 12px; background: white; border-radius: 8px; margin-bottom: 8px; }
+    .message .user { font-weight: bold; color: #1a5f2a; }
+    .chat-input { display: flex; gap: 10px; }
+    .chat-input input { flex: 1; }
+    .user-info {
+      display: flex;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #1a5f2a, #2d8f4e);
+      color: white;
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+    .stats { display: flex; gap: 30px; }
+    .stat { text-align: center; }
+    .stat-value { font-size: 24px; font-weight: bold; }
+    #log { background: #1a1a1a; color: #0f0; padding: 15px; border-radius: 10px; font-family: monospace; max-height: 300px; overflow-y: auto; }
+    #log div { margin: 3px 0; }
+    #log .sent { color: #0ff; }
+    #log .received { color: #0f0; }
+    #log .error { color: #f00; }
+    #log .info { color: #ff0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🌿 Ekoloko SFS Client 🌿</h1>
+    
+    <div id="debugPanel" class="panel">
+      <h3>Debug Log</h3>
+      <div id="log"></div>
+    </div>
+    
+    <div id="loginPanel" class="panel login-form">
+      <h2>התחברות</h2>
+      <input type="text" id="username" placeholder="שם משתמש">
+      <input type="password" id="password" placeholder="סיסמה">
+      <div style="margin-top: 15px;">
+        <button onclick="handleLogin()">התחבר</button>
+        <button onclick="handleRegister()">הירשם</button>
+      </div>
+      <div style="margin-top: 15px;">
+        <label><input type="checkbox" id="useTcp"> השתמש ב-TCP (SFS)</label>
+      </div>
+    </div>
+    
+    <div id="gamePanel" class="panel hidden">
+      <div class="user-info">
+        <h2 id="welcomeUser">שלום!</h2>
+        <div class="stats">
+          <div class="stat"><div class="stat-value" id="userLevel">1</div><div>רמה</div></div>
+          <div class="stat"><div class="stat-value" id="userCoins">100</div><div>מטבעות</div></div>
+          <div class="stat"><div class="stat-value" id="userExp">0</div><div>ניסיון</div></div>
+        </div>
+        <button onclick="handleLogout()">יציאה</button>
+      </div>
+      
+      <div id="roomsSection">
+        <h2>חדרים</h2>
+        <button onclick="refreshRooms()">רענן</button>
+        <div id="roomsList" class="rooms-grid"></div>
+      </div>
+      
+      <div id="gameArea" class="game-area hidden">
+        <div class="players-list">
+          <h3>שחקנים בחדר</h3>
+          <div id="playersList"></div>
+        </div>
+        <div class="chat-area">
+          <h3 id="roomName">צ'אט</h3>
+          <div id="chatMessages" class="chat-messages"></div>
+          <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="הודעה..." onkeypress="if(event.key==='Enter')sendChat()">
+            <button onclick="sendChat()">שלח</button>
+          </div>
+          <button onclick="leaveRoom()" style="margin-top: 15px; background: #666;">עזוב חדר</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+let ws = null;
+let tcpSocket = null;
+let sessionToken = null;
+let currentUser = null;
+let currentRoom = null;
+let useTcp = false;
+
+function log(msg, type = 'info') {
+  const logDiv = document.getElementById('log');
+  const div = document.createElement('div');
+  div.className = type;
+  div.textContent = `[${new Date().toLocaleTimeString()}] ${msg}`;
+  logDiv.appendChild(div);
+  logDiv.scrollTop = logDiv.scrollHeight;
+}
+
+function connectWebSocket() {
+  const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+  ws = new WebSocket(`${protocol}//${window.location.hostname}:8080`);
+  
+  ws.onopen = () => log('WebSocket connected', 'sent');
+  ws.onmessage = (e) => {
+    log('Received: ' + e.data.substring(0, 200), 'received');
+    handleMessage(JSON.parse(e.data));
+  };
+  ws.onclose = () => log('WebSocket disconnected', 'error');
+  ws.onerror = (e) => log('WebSocket error', 'error');
+}
+
+function connectTcp() {
+  log('TCP connection not implemented in browser - use WebSocket for testing', 'info');
+  useTcp = false;
+  connectWebSocket();
+}
+
+function handleMessage(msg) {
+  switch (msg.type) {
+    case 'handshake':
+      log('Handshake successful', 'info');
+      break;
+    case 'login_response':
+      if (msg.success) {
+        sessionToken = msg.sessionToken;
+        currentUser = msg.user;
+        showGamePanel();
+        refreshRooms();
+        log(`Logged in as ${currentUser.username}`, 'info');
+      } else {
+        log('Login failed: ' + msg.error, 'error');
+      }
+      break;
+    case 'room_list_response':
+      displayRooms(msg.rooms);
+      break;
+    case 'join_room_response':
+      if (msg.success) {
+        currentRoom = msg.room;
+        document.getElementById('roomsSection').classList.add('hidden');
+        document.getElementById('gameArea').classList.remove('hidden');
+        document.getElementById('roomName').textContent = currentRoom.name_iw || currentRoom.name;
+        displayPlayers(currentRoom.players);
+        log(`Joined room: ${currentRoom.name}`, 'info');
+      } else {
+        log('Join failed: ' + msg.error, 'error');
+      }
+      break;
+    case 'leave_room_response':
+      currentRoom = null;
+      document.getElementById('roomsSection').classList.remove('hidden');
+      document.getElementById('gameArea').classList.add('hidden');
+      refreshRooms();
+      break;
+    case 'player_joined':
+      if (currentRoom) {
+        currentRoom.players.push(msg.player);
+        displayPlayers(currentRoom.players);
+        addChatMessage('system', `${msg.player.username} הצטרף לחדר`);
+      }
+      break;
+    case 'player_left':
+      if (currentRoom) {
+        currentRoom.players = currentRoom.players.filter(p => p.odId !== msg.odId);
+        displayPlayers(currentRoom.players);
+        addChatMessage('system', `${msg.username} עזב`);
+      }
+      break;
+    case 'chat_message':
+      addChatMessage(msg.sender.username, msg.message);
+      break;
+    case 'extension_response':
+      log('Extension response: ' + JSON.stringify(msg).substring(0, 100), 'info');
+      break;
+  }
+}
+
+function handleLogin() {
+  const username = document.getElementById('username').value.trim();
+  const password = document.getElementById('password').value;
+  useTcp = document.getElementById('useTcp').checked;
+  
+  if (!username) {
+    log('Please enter username', 'error');
+    return;
+  }
+  
+  if (useTcp) {
+    connectTcp();
+  } else {
+    if (!ws || ws.readyState !== WebSocket.OPEN) {
+      connectWebSocket();
+    }
+    setTimeout(() => {
+      ws.send(JSON.stringify({
+        cmd: 'login',
+        data: { username, password }
+      }));
+      log('Login request sent: ' + username, 'sent');
+    }, 500);
+  }
+}
+
+function handleRegister() {
+  const username = document.getElementById('username').value.trim();
+  const password = document.getElementById('password').value;
+  
+  if (!username || !password) {
+    log('Please enter username and password', 'error');
+    return;
+  }
+  
+  if (!ws || ws.readyState !== WebSocket.OPEN) {
+    connectWebSocket();
+  }
+  
+  setTimeout(() => {
+    ws.send(JSON.stringify({
+      cmd: 'login',
+      data: { username, password, register: true }
+    }));
+    log('Register request sent: ' + username, 'sent');
+  }, 500);
+}
+
+function handleLogout() {
+  if (ws && ws.readyState === WebSocket.OPEN) {
+    ws.send(JSON.stringify({ cmd: 'logout' }));
+  }
+  sessionToken = null;
+  currentUser = null;
+  currentRoom = null;
+  document.getElementById('loginPanel').classList.remove('hidden');
+  document.getElementById('gamePanel').classList.add('hidden');
+}
+
+function showGamePanel() {
+  document.getElementById('loginPanel').classList.add('hidden');
+  document.getElementById('gamePanel').classList.remove('hidden');
+  document.getElementById('welcomeUser').textContent = `שלום, ${currentUser.username}`;
+  updateStats();
+}
+
+function updateStats() {
+  if (currentUser) {
+    document.getElementById('userLevel').textContent = currentUser.level;
+    document.getElementById('userCoins').textContent = currentUser.coins;
+    document.getElementById('userExp').textContent = currentUser.experience;
+  }
+}
+
+function refreshRooms() {
+  if (ws && ws.readyState === WebSocket.OPEN) {
+    ws.send(JSON.stringify({ cmd: 'get_room_list' }));
+    log('Room list requested', 'sent');
+  }
+}
+
+function displayRooms(rooms) {
+  const container = document.getElementById('roomsList');
+  container.innerHTML = rooms.map(room => `
+    <div class="room-card" onclick="joinRoom(${room.id})">
+      <h3>${room.name}</h3>
+      <div style="color: #666;">${room.name_iw || ''}</div>
+      <div>${room.playerCount}/${room.maxPlayers} שחקנים</div>
+      ${room.isNewbie ? '<div style="color: #ffd700;">למתחילים</div>' : ''}
+    </div>
+  `).join('');
+}
+
+function joinRoom(roomId) {
+  if (ws && ws.readyState === WebSocket.OPEN) {
+    ws.send(JSON.stringify({ cmd: 'join_room', data: { roomId } }));
+    log('Join room request: ' + roomId, 'sent');
+  }
+}
+
+function leaveRoom() {
+  if (ws && ws.readyState === WebSocket.OPEN) {
+    ws.send(JSON.stringify({ cmd: 'leave_room' }));
+    log('Leave room request', 'sent');
+  }
+}
+
+function displayPlayers(players) {
+  const container = document.getElementById('playersList');
+  container.innerHTML = players.map(p => `
+    <div class="player-item">
+      <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #1a5f2a, #2d8f4e); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">
+        ${p.username.charAt(0).toUpperCase()}
+      </div>
+      <div>
+        <div>${p.username}</div>
+        <div style="font-size: 12px; color: #666;">רמה ${p.level}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function sendChat() {
+  const input = document.getElementById('chatInput');
+  const message = input.value.trim();
+  if (!message || !currentRoom) return;
+  
+  if (ws && ws.readyState === WebSocket.OPEN) {
+    ws.send(JSON.stringify({ cmd: 'public_message', data: { message } }));
+    input.value = '';
+  }
+}
+
+function addChatMessage(username, message) {
+  const container = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'message';
+  div.innerHTML = `<span class="user">${username}:</span> ${message}`;
+  container.appendChild(div);
+  container.scrollTop = container.scrollHeight;
+}
+
+log('Client initialized', 'info');
+</script>
+</body>
+</html>
